@@ -83,7 +83,7 @@ jobs:
         env:
           LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
-          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL || 'MiniMax-M2' }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL || 'MiniMax-M2.7' }}
           # 짧은 브리프는 본문·radar보다 호출량이 작아 4개까지 병렬 처리한다.
           LLM_CONCURRENCY: "4"
           FULLTEXT_CONCURRENCY: "8"
@@ -183,7 +183,7 @@ jobs:
           RELEASE_TARGET: ${{ inputs.release_target || '40' }}
           LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
-          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL || 'MiniMax-M2' }}
+          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL || 'MiniMax-M2.7' }}
           LLM_CONCURRENCY: "4"
           FULLTEXT_CONCURRENCY: "8"
           LLM_TIMEOUT_MS: "120000"
@@ -329,7 +329,15 @@ jobs:
           MONITOR_MIN_LATEST_ITEMS: "1"
           MONITOR_REQUIRE_TODAY_AFTER_KST: "10"
           MONITOR_SW_CACHE: "vmcache-v8"
-        run: npm run monitor:production
+        # Pages may serve the previous index for a few minutes. Retry only the read-only checks.
+        run: |
+          for delay in 0 60 120 150; do
+            sleep "$delay"
+            if npm run monitor:production; then
+              exit 0
+            fi
+          done
+          exit 1
 
       - name: Upload production monitoring result
         if: always()

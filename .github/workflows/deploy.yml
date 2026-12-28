@@ -81,7 +81,15 @@ jobs:
           MONITOR_MIN_LATEST_ITEMS: "1"
           MONITOR_REQUIRE_TODAY_AFTER_KST: "10"
           MONITOR_SW_CACHE: "vmcache-v8"
-        run: npm run monitor:production
+        # Pages may serve the previous index for a few minutes. Retry only the read-only checks.
+        run: |
+          for delay in 0 60 120 150; do
+            sleep "$delay"
+            if npm run monitor:production; then
+              exit 0
+            fi
+          done
+          exit 1
 
       - name: Upload production monitoring result
         if: always()

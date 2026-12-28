@@ -190,7 +190,7 @@ const BRIEF_SCHEMA = {
   additionalProperties: false,
 };
 
-export async function generateBrief(post, attempt = 1) {
+export async function generateBrief(post, attempt = 1, feedback = "") {
   const content = (post.fullText || post.body || post.title || "").slice(0, 2000);
   const item = await jsonCall({
     temperature: 0.1,
@@ -198,7 +198,9 @@ export async function generateBrief(post, attempt = 1) {
       "당신은 한국 동물병원 수의사를 위한 '해외 브리핑'의 에디터입니다.",
       "해외 수의 소식 하나를 '간추린 소식'용으로 핵심을 읽을 수 있게 정리합니다.",
       "- titleKo: 핵심을 담은 재작성 제목(직역 금지, 낚시 금지, 45자 이내).",
-      `- summaryKo: 3~5문장, ${BRIEF_MIN_CHARS}~450자로 무슨 일이고 왜 중요한지 설명합니다. 핵심 사실·맥락·독자에게 중요한 점을 포함합니다. 한 문장짜리 메모나 제목 반복은 금지합니다. 모든 문장 '~습니다/~입니다'체.`,
+      `- summaryKo: 5~7문장으로 배경, 주요 사실, 결과, 의미를 서술합니다. 공백 제외 최소 ${BRIEF_MIN_CHARS}자, 목표 400자입니다. 글자 수를 직접 세지 마세요. 핵심 사실·맥락·독자에게 중요한 점을 포함합니다. 한 문장짜리 메모나 제목 반복은 금지합니다. 모든 문장 '~습니다/~입니다'체.`,
+      "- 원문에 없는 수치나 해석을 추가하지 마세요. 근거가 부족하면 짧게 끝내세요.",
+      ...(feedback ? [feedback] : []),
       "- 제목과 요약 모두 순수 한국어만. 중국어(한자)·일본어·러시아어 금지. 영어는 인명·기관명·약어만.",
       "- 약물 용량·구체적 처치법은 옮기지 않습니다.",
     ].join("\n"),
@@ -207,8 +209,8 @@ export async function generateBrief(post, attempt = 1) {
     // MiniMax는 답하기 전에 thinking 블록을 쓰는데 그 토큰도 max_tokens에서
     // 깎인다. 200으로 실험했을 때 128/157이 thinking만 채우고 답을 못 내
     // "JSON을 찾지 못했습니다"로 실패했다(scripts/backfill-category.js 실측).
-    // 1200으로 올려 짧은 브리프의 JSON 응답을 안정적으로 받는다.
-    maxTokens: 1600,
+    // M2.7의 긴 응답이 JSON 중간에서 잘리지 않게 하고 일일 실행의 2회 제한을 지킨다.
+    maxTokens: 2200,
   });
 
   if (!String(item?.titleKo || "").trim() || !String(item?.summaryKo || "").trim()) {
@@ -217,7 +219,7 @@ export async function generateBrief(post, attempt = 1) {
   // 외국어 혼입은 재생성 후 마지막에 제거한다. 제목·요약이 한국어가 아니면
   // 제거한 결과를 발행하지 않고 한 번 더 시도해 빈 카드 생성을 막는다.
   let foreign = foreignScriptIn({ titleKo: item.titleKo, leadKo: item.summaryKo, bodyKo: [] });
-  if (foreign && attempt < 3) return generateBrief(post, attempt + 1);
+  if (foreign && attempt < Math.min(3, GENERATION_MAX_ATTEMPTS)) return generateBrief(post, attempt + 1, "지난 응답에 외국 문자가 섞였습니다. 한국어로 다시 작성하세요.");
   if (foreign) {
     item.titleKo = item.titleKo.replace(/[一-鿿぀-ヿЀ-ӿ]+/g, "").replace(/\s{2,}/g, " ").trim();
     item.summaryKo = item.summaryKo.replace(/[一-鿿぀-ヿЀ-ӿ]+/g, "").replace(/\s{2,}/g, " ").trim();
@@ -225,8 +227,11 @@ export async function generateBrief(post, attempt = 1) {
   const titleKo = String(item.titleKo || "").trim();
   const summaryKo = String(item.summaryKo || "").replace(/\s+/g, " ").trim();
   const briefLength = summaryKo.replace(/\s/g, "").length;
-  if ((!/[가-힣]/.test(titleKo) || !/[가-힣]/.test(summaryKo) || briefLength < BRIEF_MIN_CHARS) && attempt < 3) {
-    return generateBrief(post, attempt + 1);
+  if ((!/[가-힣]/.test(titleKo) || !/[가-힣]/.test(summaryKo) || briefLength < BRIEF_MIN_CHARS) && attempt < Math.min(3, GENERATION_MAX_ATTEMPTS)) {
+    const feedback = briefLength < BRIEF_MIN_CHARS
+      ? "지난 요약은 공백 제외 " + briefLength + "자였습니다. 원문에서 빠진 사실이 있다면 보충해 주세요."
+      : "지난 제목이나 요약에 한국어가 빠졌습니다. 둘 다 한국어로 작성하세요.";
+    return generateBrief(post, attempt + 1, feedback);
   }
   if (!/[가-힣]/.test(titleKo) || !/[가-힣]/.test(summaryKo) || briefLength < BRIEF_MIN_CHARS) {
     throw new Error("브리프 한국어·분량 기준 미달");
