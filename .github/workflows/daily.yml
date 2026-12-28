@@ -2,9 +2,14 @@ name: Daily source-first newsroom
 
 on:
   schedule:
+    - cron: '17 6 * * *'
     - cron: "0 0 * * *"
   workflow_dispatch:
     inputs:
+      check_only:
+        description: "복구 조건과 알림 연결만 검사 (배포·발행·DM 없음)"
+        type: boolean
+        default: false
       release_target:
         description: "수동 누락 회수 시 해당 날짜 지면에 누적할 최대 발행 건수"
         required: false
@@ -16,7 +21,55 @@ permissions:
   issues: write
 
 jobs:
+  recovery-check:
+    if: github.event.schedule == '17 6 * * *' || inputs.check_only
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+    timeout-minutes: 4
+    outputs:
+      needed: ${{ steps.guard.outputs.needed }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            scripts/repair-check.mjs
+            site/latest.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - id: guard
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/repair-check.mjs publish
+      - name: Check receipt channel without sending a message
+        if: inputs.check_only
+        env:
+          RECEIPT: ${{ secrets.SHINGOON_REPAIR_RECEIPT }}
+        run: |
+          curl --fail --silent --show-error --max-time 15 -X POST -H "Authorization: Bearer $RECEIPT" https://shingoon-monitor.seovenceo.workers.dev/api/repair-result/publish/check
+
+  recovery-result:
+    needs: [recovery-check, newsroom]
+    if: always() && github.event.schedule == '17 6 * * *' && needs.recovery-check.outputs.needed == 'true' && needs.newsroom.result != 'skipped'
+    runs-on: ubuntu-latest
+    permissions: {}
+    timeout-minutes: 2
+    steps:
+      - name: Report recovery outcome
+        env:
+          RECEIPT: ${{ secrets.SHINGOON_REPAIR_RECEIPT }}
+          RESULT: ${{ needs.newsroom.result }}
+        run: |
+          curl --fail --silent --show-error --max-time 15 --retry 2 -X POST -H "Authorization: Bearer $RECEIPT" "https://shingoon-monitor.seovenceo.workers.dev/api/repair-result/publish/$RESULT"
+
   newsroom:
+    needs: recovery-check
+    if: github.ref == 'refs/heads/main' && !cancelled() && !inputs.check_only && (needs.recovery-check.result == 'skipped' || (needs.recovery-check.result == 'success' && needs.recovery-check.outputs.needed == 'true'))
     runs-on: ubuntu-latest
     concurrency:
       group: daily-source-first-newsroom
@@ -356,8 +409,15 @@ jobs:
 
       # 실패 알림 이슈가 열려 있는데 이번 실행은 성공했다면 복구된 것 —
       # 방치돼 "늘 열려있는" 알림으로 무시당하지 않도록 닫아준다.
+      - name: Verify the catch-up edition was published
+        if: github.event.schedule == '17 6 * * *'
+        run: |
+          node --input-type=module - <<'NODE'
+          const issue = await (await fetch('https://news.vetmanlab.com/latest.json',{cache:'no-store'})).json();
+          if (issue.date !== new Date(Date.now()+32400000).toISOString().slice(0,10) || issue.status !== 'published' || !issue.items?.length) throw Error('Edition not live');
+          NODE
       - name: Close recovered failure issue
-        if: success()
+        if: success() && github.event.schedule != '17 6 * * *'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -372,7 +432,7 @@ jobs:
       # 라벨로 열린 이슈를 찾아 있으면 댓글만 남기고, 없으면 새로 만든다 —
       # 연속 실패가 이슈를 계속 새로 만들지 않게.
       - name: Notify on failure
-        if: failure()
+        if: failure() && github.event.schedule != '17 6 * * *'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

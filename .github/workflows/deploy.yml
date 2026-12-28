@@ -6,7 +6,14 @@ name: Deploy site
 # 필요할 때 쓴다. 데이터를 만들지도, 커밋하지도 않는다.
 
 on:
+  schedule:
+    - cron: '37 10 * * *'
   workflow_dispatch:
+    inputs:
+      check_only:
+        description: "복구 조건과 알림 연결만 검사 (배포·발행·DM 없음)"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -17,7 +24,55 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  recovery-check:
+    if: github.event.schedule == '37 10 * * *' || inputs.check_only
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      actions: read
+    timeout-minutes: 4
+    outputs:
+      needed: ${{ steps.guard.outputs.needed }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            scripts/repair-check.mjs
+            site/latest.json
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - id: guard
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/repair-check.mjs deploy
+      - name: Check receipt channel without sending a message
+        if: inputs.check_only
+        env:
+          RECEIPT: ${{ secrets.SHINGOON_REPAIR_RECEIPT }}
+        run: |
+          curl --fail --silent --show-error --max-time 15 -X POST -H "Authorization: Bearer $RECEIPT" https://shingoon-monitor.seovenceo.workers.dev/api/repair-result/deploy/check
+
+  recovery-result:
+    needs: [recovery-check, deploy]
+    if: always() && github.event.schedule == '37 10 * * *' && needs.recovery-check.outputs.needed == 'true' && needs.deploy.result != 'skipped'
+    runs-on: ubuntu-latest
+    permissions: {}
+    timeout-minutes: 2
+    steps:
+      - name: Report recovery outcome
+        env:
+          RECEIPT: ${{ secrets.SHINGOON_REPAIR_RECEIPT }}
+          RESULT: ${{ needs.deploy.result }}
+        run: |
+          curl --fail --silent --show-error --max-time 15 --retry 2 -X POST -H "Authorization: Bearer $RECEIPT" "https://shingoon-monitor.seovenceo.workers.dev/api/repair-result/deploy/$RESULT"
+
   deploy:
+    needs: recovery-check
+    if: github.ref == 'refs/heads/main' && !cancelled() && !inputs.check_only && (needs.recovery-check.result == 'skipped' || (needs.recovery-check.result == 'success' && needs.recovery-check.outputs.needed == 'true'))
     runs-on: ubuntu-latest
     timeout-minutes: 20
     steps:
@@ -60,6 +115,9 @@ jobs:
         env:
           RETENTION_BASE_REF: HEAD^
 
+      - name: Confirm the published commit has not changed
+        if: github.event_name == 'schedule'
+        run: test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
       - name: Deploy to Cloudflare Pages
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
@@ -105,7 +163,7 @@ jobs:
         run: node src/indexnow.js
 
       - name: Close recovered deploy issue
-        if: success()
+        if: success() && github.event.schedule != '37 10 * * *'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -116,7 +174,7 @@ jobs:
           fi
 
       - name: Notify on deploy failure
-        if: failure()
+        if: failure() && github.event.schedule != '37 10 * * *'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
