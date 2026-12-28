@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-10-21T03:17:01.125Z",
+  "generatedAt": "2026-12-28T05:01:38.496Z",
   "status": "passed",
   "counts": {
-    "htmlPages": 1883,
-    "articles": 1742,
-    "index": 826,
-    "noindex": 916,
-    "sitemap": 872,
-    "newsSitemap": 19,
+    "htmlPages": 1925,
+    "articles": 1782,
+    "index": 854,
+    "noindex": 928,
+    "sitemap": 900,
+    "newsSitemap": 28,
     "rssItems": 100,
     "rssIncomplete": 0,
     "noindexInSitemap": 0,
     "knownQualityHits": 0,
     "brokenInternalLinks": 0,
-    "indexImages": 826,
+    "indexImages": 854,
     "indexImageRightsCritical": 0
   },
   "performance": {
-    "homepageBytes": 264868,
+    "homepageBytes": 299731,
     "searchSizes": [
       {
         "file": "search.json",
-        "bytes": 752838
+        "bytes": 779245
       },
       {
         "file": "search/2026-05.json",
@@ -46,9 +46,13 @@
       {
         "file": "search/2026-10.json",
         "bytes": 160803
+      },
+      {
+        "file": "search/2026-12.json",
+        "bytes": 26470
       }
     ],
-    "articleBytes": 35338989,
+    "articleBytes": 36175280,
     "searchFirstRequestBytes": 136313
   },
   "duplicate": {
@@ -58,11 +62,11 @@
   },
   "indexPolicy": {
     "previousIndex": 318,
-    "currentIndex": 826,
-    "currentNoindex": 916,
-    "delta": 508,
+    "currentIndex": 854,
+    "currentNoindex": 928,
+    "delta": 536,
     "reasonCounts": {
-      "build-policy": 471,
+      "build-policy": 483,
       "brief-tier": 368,
       "brief-too-short": 368,
       "source-relay": 39,
@@ -81,9 +85,9 @@
     "samples": {
       "index": [
         {
-          "date": "2026-10-21",
-          "id": "v1_2e3ebb428e96136d",
-          "title": "개 피하 평활근육종에서 18F-FDG PET/CT 종양 공격성 평가",
+          "date": "2026-12-28",
+          "id": "v1_2fb7b05c26849058",
+          "title": "반려견 생애주기별 건강검진 우선순위 개발",
           "indexable": true,
           "tier": "brief",
           "clinicalRisk": "medium",
@@ -94,9 +98,9 @@
           ]
         },
         {
-          "date": "2026-10-21",
-          "id": "v1_5750714ca3a339d5",
-          "title": "기니피그 백혈구 면역표현형 분석을 위한 실용적 세포유동분석법 개발",
+          "date": "2026-12-28",
+          "id": "v1_74543d888c511660",
+          "title": "코끼리상어 유전자발광 조절 서열, 어류 연구 유용성 확인",
           "indexable": true,
           "tier": "brief",
           "clinicalRisk": "medium",
@@ -107,9 +111,9 @@
           ]
         },
         {
-          "date": "2026-10-21",
-          "id": "v1_fa8293d1df6f7039",
-          "title": "기생충을 활용한 사우디아라비아 건조 생태계 환경 변화 감시",
+          "date": "2026-12-28",
+          "id": "v1_fe7747aa621326d0",
+          "title": "알파카 앞다리 신경 해부학, 기존 상지와 차이 확인",
           "indexable": true,
           "tier": "brief",
           "clinicalRisk": "medium",
@@ -120,9 +124,9 @@
           ]
         },
         {
-          "date": "2026-10-21",
-          "id": "v1_3cf9f3bcd42a8bce",
-          "title": "브라질tilapia 양식장 7종 병원체 감시 결과",
+          "date": "2026-12-28",
+          "id": "v1_ebb7c9b5b9c232bc",
+          "title": "벌 접촉 후 반복된 혈복강이 의심된 개 사례",
           "indexable": true,
           "tier": "brief",
           "clinicalRisk": "low",
@@ -133,9 +137,9 @@
           ]
         },
         {
-          "date": "2026-10-21",
-          "id": "v1_c59e18d389f1937e",
-          "title": "바다거북 재활 성과 평가 기준 제시… 스페인 43년간 2,270건 분석",
+          "date": "2026-12-28",
+          "id": "v1_60571b7e57428a04",
+          "title": "닭고리의 살모넬라·캠필로박터 사육 단계 관리",
           "indexable": true,
           "tier": "brief",
           "clinicalRisk": "medium",
@@ -146,85 +150,9 @@
           ]
         },
         {
-          "date": "2026-10-21",
-          "id": "v1_d6321c9c22cf82ab",
-          "title": "흰점모기 유충에 대한 테메포스와 Bti 혼합제의 시너지 효과",
-          "indexable": true,
-          "tier": "brief",
-          "clinicalRisk": "medium",
-          "paragraphs": 1,
-          "qualityIssues": [],
-          "reasons": [
-            "brief-tier"
-          ]
-        },
-        {
-          "date": "2026-10-21",
-          "id": "v1_62645e8a8f928677",
-          "title": "브라질 출신 기생충 연구 전문가, 미국 수의대 연구팀 합류",
-          "indexable": true,
-          "tier": "brief",
-          "clinicalRisk": "medium",
-          "paragraphs": 1,
-          "qualityIssues": [],
-          "reasons": [
-            "brief-tier"
-          ]
-        },
-        {
-          "date": "2026-10-21",
-          "id": "v1_8a10882bd6a7c021",
-          "title": "버지니아 수의대 '퍼피 팔루자', 수의대생에 첫 건강검진 실습 기회 제공",
-          "indexable": true,
-          "tier": "brief",
-          "clinicalRisk": "medium",
-          "paragraphs": 1,
-          "qualityIssues": [],
-          "reasons": [
-            "brief-tier"
-          ]
-        },
-        {
-          "date": "2026-10-21",
-          "id": "v1_c2334c9b8624c2d9",
-          "title": "호주 NSW, 고병원성 조류인플루엔자 대비 수의사 워크숍 개최",
-          "indexable": true,
-          "tier": "analysis",
-          "clinicalRisk": "low",
-          "paragraphs": 3,
-          "qualityIssues": [],
-          "reasons": []
-        },
-        {
-          "date": "2026-10-21",
-          "id": "v1_dc4865df40363c16",
-          "title": "애니멀 어시스티드 서비스 동물 복지 연구의 윤리적 프레임 분석",
-          "indexable": true,
-          "tier": "brief",
-          "clinicalRisk": "medium",
-          "paragraphs": 1,
-          "qualityIssues": [],
-          "reasons": [
-            "brief-tier"
-          ]
-        },
-        {
-          "date": "2026-10-21",
-          "id": "v1_a0c900020b031f46",
-          "title": "가계 양계장 조류인플루엔자 통제, 시스템 중심 One Health 접근 필요",
-          "indexable": true,
-          "tier": "brief",
-          "clinicalRisk": "medium",
-          "paragraphs": 1,
-          "qualityIssues": [],
-          "reasons": [
-            "brief-tier"
-          ]
-        },
-        {
-          "date": "2026-10-21",
-          "id": "v1_13e550bbd4c780ea",
-          "title": "변호사 출신 주수의사, 버지니아텍서 규제 의학 가르친다",
+          "date": "2026-12-28",
+          "id": "v1_7f9eb2bdf45ed3e2",
+          "title": "멜리테즈견 간모세포종의 영상 소견",
           "indexable": true,
           "tier": "brief",
           "clinicalRisk": "low",
@@ -235,9 +163,9 @@
           ]
         },
         {
-          "date": "2026-10-20",
-          "id": "v1_a3181a160621e1bb",
-          "title": "페루 1,200년 된 무모 강아지 미라 발견, 와리 시대 최초 증거",
+          "date": "2026-12-28",
+          "id": "v1_e95e46551e00d6f2",
+          "title": "북캐롤라이나 수의교육의 첫 주자들이 만든 공동체",
           "indexable": true,
           "tier": "brief",
           "clinicalRisk": "low",
@@ -248,35 +176,9 @@
           ]
         },
         {
-          "date": "2026-10-20",
-          "id": "v1_b5ccddb27f93a312",
-          "title": "수의 임상에서 진료지침 적용 실태 파악",
-          "indexable": true,
-          "tier": "brief",
-          "clinicalRisk": "medium",
-          "paragraphs": 1,
-          "qualityIssues": [],
-          "reasons": [
-            "brief-tier"
-          ]
-        },
-        {
-          "date": "2026-10-20",
-          "id": "v1_b48aaea13f76e748",
-          "title": "개 histamine 유발 피부발적 평가: 색상계측법과 주관적 평가 비교",
-          "indexable": true,
-          "tier": "brief",
-          "clinicalRisk": "medium",
-          "paragraphs": 1,
-          "qualityIssues": [],
-          "reasons": [
-            "brief-tier"
-          ]
-        },
-        {
-          "date": "2026-10-20",
-          "id": "v1_5883c93f5872d84b",
-          "title": "교모세포종 줄기세포 표적 치료를 위한 분자 메커니즘 규명",
+          "date": "2026-12-28",
+          "id": "v1_12e87bfc50ac050e",
+          "title": "EU 수의약 제한 규정, 예외 인정 기준 필요성 제기",
           "indexable": true,
           "tier": "brief",
           "clinicalRisk": "low",
@@ -287,9 +189,9 @@
           ]
         },
         {
-          "date": "2026-10-20",
-          "id": "v1_823e18efdbdb2189",
-          "title": "연구: 하이드로젤 제품로 인한 개 아크릴아미드 중독 위험",
+          "date": "2026-12-28",
+          "id": "v1_e52bcfd3ca777071",
+          "title": "급성 백혈병 개에서 발생한 뇌실내와 경추 지주막하출혈",
           "indexable": true,
           "tier": "brief",
           "clinicalRisk": "medium",
@@ -300,9 +202,9 @@
           ]
         },
         {
-          "date": "2026-10-20",
-          "id": "v1_743ca5faeef9b80d",
-          "title": "미국인의 98%, 애완동물서 건강 이점 경험",
+          "date": "2026-12-28",
+          "id": "v1_c01b975bbcf8f168",
+          "title": "고아 코끼리 새끼, 친가족과 재회의 의식",
           "indexable": true,
           "tier": "brief",
           "clinicalRisk": "medium",
@@ -313,9 +215,9 @@
           ]
         },
         {
-          "date": "2026-10-20",
-          "id": "v1_1ee4026889f67744",
-          "title": "와이오밍, 비수의사 임신검사 법안 부결…농촌 수의사 부족 지속",
+          "date": "2026-12-28",
+          "id": "v1_19850f03990d22aa",
+          "title": "견 요로암의 무증상기 조기 발견, 소변 유전자 검사 가능성",
           "indexable": true,
           "tier": "brief",
           "clinicalRisk": "medium",
@@ -326,9 +228,113 @@
           ]
         },
         {
-          "date": "2026-10-18",
-          "id": "v1_8adcd0639837809c",
-          "title": "전 세계 매개충 매개 질환 위협 확대... WOAH, 수의사들의 주의 호소",
+          "date": "2026-12-28",
+          "id": "v1_0452e0e4eac1bf42",
+          "title": "사육동물 돌봄에 바쳐진 수의사의 꿈",
+          "indexable": true,
+          "tier": "brief",
+          "clinicalRisk": "low",
+          "paragraphs": 1,
+          "qualityIssues": [],
+          "reasons": [
+            "brief-tier"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "id": "v1_d730423fa5b99739",
+          "title": "북미 수의 국가자격시험 불만 경험 접수",
+          "indexable": true,
+          "tier": "brief",
+          "clinicalRisk": "low",
+          "paragraphs": 1,
+          "qualityIssues": [],
+          "reasons": [
+            "brief-tier"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "id": "v1_e683c09182e0d444",
+          "title": "부신기능항진증 개 심실 재형성과 심기능 저하 위험요인",
+          "indexable": true,
+          "tier": "brief",
+          "clinicalRisk": "medium",
+          "paragraphs": 1,
+          "qualityIssues": [],
+          "reasons": [
+            "brief-tier"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "id": "v1_b83bc5116dad6315",
+          "title": "이제니벳맙 골관절염 치료의 현장 안전성 확인",
+          "indexable": true,
+          "tier": "brief",
+          "clinicalRisk": "medium",
+          "paragraphs": 1,
+          "qualityIssues": [],
+          "reasons": [
+            "brief-tier"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "id": "v1_9028f1fce2cc2589",
+          "title": "슬로바키아 개 파르보바이러스의 신종 변이 확산",
+          "indexable": true,
+          "tier": "brief",
+          "clinicalRisk": "low",
+          "paragraphs": 1,
+          "qualityIssues": [],
+          "reasons": [
+            "brief-tier"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "id": "v1_5f6c5d4b362cec33",
+          "title": "스웨덴 고양이의 러스트렐라바이러스 연관 비틀거림병",
+          "indexable": true,
+          "tier": "brief",
+          "clinicalRisk": "medium",
+          "paragraphs": 1,
+          "qualityIssues": [],
+          "reasons": [
+            "brief-tier"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "id": "v1_0488a69f46e6f5ea",
+          "title": "기업의 무한 성장이 수의 진료에 남기는 위험",
+          "indexable": true,
+          "tier": "brief",
+          "clinicalRisk": "low",
+          "paragraphs": 1,
+          "qualityIssues": [],
+          "reasons": [
+            "brief-tier"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "id": "v1_7ace3b5b77ff6bec",
+          "title": "아카반바이러스 중화 항체 개발로 혈청 진단 기반화",
+          "indexable": true,
+          "tier": "brief",
+          "clinicalRisk": "medium",
+          "paragraphs": 1,
+          "qualityIssues": [],
+          "reasons": [
+            "brief-tier"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "id": "v1_4202f81ae0194e60",
+          "title": "소 제대절개술, 합성 봉합사 우위 아직 불분명",
           "indexable": true,
           "tier": "brief",
           "clinicalRisk": "medium",
@@ -340,6 +346,162 @@
         }
       ],
       "noindex": [
+        {
+          "date": "2026-12-28",
+          "id": "v1_deed4264681e7e6f",
+          "title": "정액 냉각에서 MSC 유래 세포외 소포의 가능성",
+          "indexable": false,
+          "tier": "analysis",
+          "clinicalRisk": "medium",
+          "paragraphs": 3,
+          "qualityIssues": [],
+          "reasons": [
+            "build-policy"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "id": "v1_6149a65ba03c2f76",
+          "title": "일본 반려견·반려묘 선천성 심장질환 역학 연구",
+          "indexable": false,
+          "tier": "analysis",
+          "clinicalRisk": "medium",
+          "paragraphs": 3,
+          "qualityIssues": [],
+          "reasons": [
+            "build-policy"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "id": "v1_268f4ba2070b4185",
+          "title": "건막결막염 위험 품종과 안검 검사 소견 분석",
+          "indexable": false,
+          "tier": "analysis",
+          "clinicalRisk": "medium",
+          "paragraphs": 3,
+          "qualityIssues": [],
+          "reasons": [
+            "build-policy"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "id": "v1_5b676396063a30a1",
+          "title": "감병견 신장 손상과 요침사 에르리키아 카니스 DNA 탐색",
+          "indexable": false,
+          "tier": "analysis",
+          "clinicalRisk": "medium",
+          "paragraphs": 3,
+          "qualityIssues": [],
+          "reasons": [
+            "build-policy"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "id": "v1_e44255d3691d44ae",
+          "title": "고양이 호흡질환 감별, 호흡수·산소포화도 활용",
+          "indexable": false,
+          "tier": "analysis",
+          "clinicalRisk": "medium",
+          "paragraphs": 3,
+          "qualityIssues": [],
+          "reasons": [
+            "build-policy"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "id": "v1_ff26ffd4b6291103",
+          "title": "개 근막 생체역학 시험, 시편 길이가 탄성계수를 좌우",
+          "indexable": false,
+          "tier": "analysis",
+          "clinicalRisk": "medium",
+          "paragraphs": 3,
+          "qualityIssues": [],
+          "reasons": [
+            "build-policy"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "id": "v1_5d64b3e4a7984cdb",
+          "title": "이집트 고양이의 고양이백혈병바이러스 감염율과 위험요인",
+          "indexable": false,
+          "tier": "analysis",
+          "clinicalRisk": "medium",
+          "paragraphs": 3,
+          "qualityIssues": [],
+          "reasons": [
+            "build-policy"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "id": "v1_62af3525fa1a8d4b",
+          "title": "고양이 단백질·아미노산 대사 특성과 영양 관리",
+          "indexable": false,
+          "tier": "analysis",
+          "clinicalRisk": "medium",
+          "paragraphs": 3,
+          "qualityIssues": [],
+          "reasons": [
+            "build-policy"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "id": "v1_14b297d5523c3099",
+          "title": "세포 외 비멘틴 백신, 골육종 개들의 생존 기간 300일",
+          "indexable": false,
+          "tier": "evidence",
+          "clinicalRisk": "medium",
+          "paragraphs": 4,
+          "qualityIssues": [],
+          "reasons": [
+            "build-policy"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "id": "v1_16c8710cf1ea13da",
+          "title": "골든 리트리버 십자인대 파열, 중성화 시점의 영향 확인",
+          "indexable": false,
+          "tier": "evidence",
+          "clinicalRisk": "medium",
+          "paragraphs": 3,
+          "qualityIssues": [],
+          "reasons": [
+            "build-policy"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "id": "v1_5c50deb244ec8c82",
+          "title": "캐나다로 수입된 개 13.1%에서 레ishmaniasis 항체 양성",
+          "indexable": false,
+          "tier": "evidence",
+          "clinicalRisk": "medium",
+          "paragraphs": 3,
+          "qualityIssues": [],
+          "reasons": [
+            "build-policy"
+          ]
+        },
+        {
+          "date": "2026-12-28",
+          "id": "v1_467f9e0f85846b7c",
+          "title": "일리노이에서 치명적 Orientia 유사균 감염 보고",
+          "indexable": false,
+          "tier": "evidence",
+          "clinicalRisk": "medium",
+          "paragraphs": 3,
+          "qualityIssues": [],
+          "reasons": [
+            "build-policy"
+          ]
+        },
         {
           "date": "2026-10-21",
           "id": "v1_e5f0e0da8d46ebec",
@@ -437,162 +599,6 @@
           "title": "뉴멕시코 가축 살충류 추가 확인… 이동 제한 구역 확대",
           "indexable": false,
           "tier": "analysis",
-          "clinicalRisk": "medium",
-          "paragraphs": 3,
-          "qualityIssues": [],
-          "reasons": [
-            "build-policy"
-          ]
-        },
-        {
-          "date": "2026-10-21",
-          "id": "v1_d892a50cdcc3258c",
-          "title": "미국 각지 광견병 경고 확산…감염된 고양이·박쥐·너구리 발견",
-          "indexable": false,
-          "tier": "analysis",
-          "clinicalRisk": "medium",
-          "paragraphs": 3,
-          "qualityIssues": [],
-          "reasons": [
-            "build-policy"
-          ]
-        },
-        {
-          "date": "2026-10-21",
-          "id": "v1_d8f5c63e76742c97",
-          "title": "워싱턴 유방농장 조류독감 확산...첫 인간 감염자 확인",
-          "indexable": false,
-          "tier": "analysis",
-          "clinicalRisk": "medium",
-          "paragraphs": 3,
-          "qualityIssues": [],
-          "reasons": [
-            "build-policy"
-          ]
-        },
-        {
-          "date": "2026-10-21",
-          "id": "v1_e672a6aaed73efdf",
-          "title": "연구진, 개 반응 예측 AI 데이터셋 680만 프레임 구축",
-          "indexable": false,
-          "tier": "analysis",
-          "clinicalRisk": "medium",
-          "paragraphs": 3,
-          "qualityIssues": [],
-          "reasons": [
-            "build-policy"
-          ]
-        },
-        {
-          "date": "2026-10-21",
-          "id": "v1_851ccc7781e7a271",
-          "title": "고양이 신장에서 발견된 지용성 저장고, 변하지 않는 체화학적 개인지문 만들어",
-          "indexable": false,
-          "tier": "evidence",
-          "clinicalRisk": "medium",
-          "paragraphs": 3,
-          "qualityIssues": [],
-          "reasons": [
-            "build-policy"
-          ]
-        },
-        {
-          "date": "2026-10-21",
-          "id": "v1_47395733f241454a",
-          "title": "너구리 농장 H5N1 발생, 전염병 위험 경고",
-          "indexable": false,
-          "tier": "analysis",
-          "clinicalRisk": "medium",
-          "paragraphs": 3,
-          "qualityIssues": [],
-          "reasons": [
-            "build-policy"
-          ]
-        },
-        {
-          "date": "2026-10-21",
-          "id": "v1_ea5a7af931780f9d",
-          "title": "자폐아동 승마 치료, 스트레스 호르몬 23% 더 감소",
-          "indexable": false,
-          "tier": "analysis",
-          "clinicalRisk": "medium",
-          "paragraphs": 3,
-          "qualityIssues": [],
-          "reasons": [
-            "build-policy"
-          ]
-        },
-        {
-          "date": "2026-10-20",
-          "id": "v1_b275b80c8f5ca134",
-          "title": "개와 고양이, 인간에서 공통되는 연쇄구균 종 확인",
-          "indexable": false,
-          "tier": "evidence",
-          "clinicalRisk": "medium",
-          "paragraphs": 3,
-          "qualityIssues": [],
-          "reasons": [
-            "build-policy"
-          ]
-        },
-        {
-          "date": "2026-10-20",
-          "id": "v1_880227d9793f3428",
-          "title": "3D 사각격자판, 하악골절서 일차 골유합 특징 확인",
-          "indexable": false,
-          "tier": "evidence",
-          "clinicalRisk": "medium",
-          "paragraphs": 3,
-          "qualityIssues": [],
-          "reasons": [
-            "build-policy"
-          ]
-        },
-        {
-          "date": "2026-10-20",
-          "id": "v1_8c24291ca4d8f610",
-          "title": "캄보디아 국제수의 교육센터 개원, 전 세계 수의사 양성 프로젝트",
-          "indexable": false,
-          "tier": "analysis",
-          "clinicalRisk": "medium",
-          "paragraphs": 3,
-          "qualityIssues": [],
-          "reasons": [
-            "build-policy"
-          ]
-        },
-        {
-          "date": "2026-10-20",
-          "id": "v1_84334227e904994f",
-          "title": "개 노화 지표 개선하는 생활성물질, 9년 연구 결과 발표",
-          "indexable": false,
-          "tier": "analysis",
-          "clinicalRisk": "medium",
-          "paragraphs": 3,
-          "qualityIssues": [],
-          "reasons": [
-            "build-policy"
-          ]
-        },
-        {
-          "date": "2026-10-20",
-          "id": "v1_94cc678c2d5d077c",
-          "title": "개·고양이 마라세치아 파키데르마티스 종합 리뷰: 기회병원체 전환과 치료 도전",
-          "indexable": false,
-          "tier": "evidence",
-          "clinicalRisk": "medium",
-          "paragraphs": 3,
-          "qualityIssues": [],
-          "reasons": [
-            "build-policy"
-          ]
-        },
-        {
-          "date": "2026-10-20",
-          "id": "v1_e35a941d8f2a1ad7",
-          "title": "개 유방종양 초음파 및 탄성초음파 진단 정확도 평가",
-          "indexable": false,
-          "tier": "evidence",
           "clinicalRisk": "medium",
           "paragraphs": 3,
           "qualityIssues": [],
@@ -2444,6 +2450,20 @@
         "card": true
       },
       {
+        "file": "article/v1_0452e0e4eac1bf42.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
+        "file": "article/v1_0488a69f46e6f5ea.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
         "file": "article/v1_04ad613ffdc2ebc6.html",
         "hero": true,
         "og": true,
@@ -2682,6 +2702,13 @@
         "card": true
       },
       {
+        "file": "article/v1_12e87bfc50ac050e.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
         "file": "article/v1_1326c67ebc8d46fe.html",
         "hero": true,
         "og": true,
@@ -2780,6 +2807,13 @@
         "card": true
       },
       {
+        "file": "article/v1_19499561b77ed362.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
         "file": "article/v1_195465cd27cbe348.html",
         "hero": true,
         "og": true,
@@ -2795,6 +2829,13 @@
       },
       {
         "file": "article/v1_1979ec64b467a7e8.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
+        "file": "article/v1_19850f03990d22aa.html",
         "hero": true,
         "og": true,
         "external": false,
@@ -3137,6 +3178,13 @@
         "card": true
       },
       {
+        "file": "article/v1_293a2ab23f0efd84.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
         "file": "article/v1_29978032bb0b103d.html",
         "hero": true,
         "og": true,
@@ -3229,6 +3277,13 @@
       },
       {
         "file": "article/v1_2f6867c07b2c3a99.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
+        "file": "article/v1_2fb7b05c26849058.html",
         "hero": true,
         "og": true,
         "external": false,
@@ -3529,6 +3584,13 @@
         "card": true
       },
       {
+        "file": "article/v1_4202f81ae0194e60.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
         "file": "article/v1_42292120b57f6819.html",
         "hero": true,
         "og": true,
@@ -3586,6 +3648,13 @@
       },
       {
         "file": "article/v1_45e4b42b6291f3c4.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
+        "file": "article/v1_4612f3e6f15b5fe7.html",
         "hero": true,
         "og": true,
         "external": false,
@@ -4061,6 +4130,13 @@
         "card": true
       },
       {
+        "file": "article/v1_5f6c5d4b362cec33.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
         "file": "article/v1_5f774a0a484f4fc0.html",
         "hero": true,
         "og": true,
@@ -4069,6 +4145,13 @@
       },
       {
         "file": "article/v1_5ff1dec6370f7fb0.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
+        "file": "article/v1_60571b7e57428a04.html",
         "hero": true,
         "og": true,
         "external": false,
@@ -4537,6 +4620,13 @@
         "card": true
       },
       {
+        "file": "article/v1_74543d888c511660.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
         "file": "article/v1_74be8b65675f913d.html",
         "hero": true,
         "og": true,
@@ -4615,6 +4705,13 @@
       },
       {
         "file": "article/v1_79d3d9c4a739850c.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
+        "file": "article/v1_7ace3b5b77ff6bec.html",
         "hero": true,
         "og": true,
         "external": false,
@@ -4755,6 +4852,13 @@
       },
       {
         "file": "article/v1_7f48e1fe61d51535.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
+        "file": "article/v1_7f9eb2bdf45ed3e2.html",
         "hero": true,
         "og": true,
         "external": false,
@@ -4978,6 +5082,13 @@
         "card": true
       },
       {
+        "file": "article/v1_8bb5a182a7cd412f.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
         "file": "article/v1_8be8c3a91b1b52fa.html",
         "hero": true,
         "og": true,
@@ -5041,6 +5152,13 @@
         "card": true
       },
       {
+        "file": "article/v1_9028f1fce2cc2589.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
         "file": "article/v1_90350a80f35950b0.html",
         "hero": true,
         "og": true,
@@ -5056,6 +5174,13 @@
       },
       {
         "file": "article/v1_91331b3bc114c5e9.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
+        "file": "article/v1_9171cbbc7007efbd.html",
         "hero": true,
         "og": true,
         "external": false,
@@ -5902,6 +6027,13 @@
         "card": true
       },
       {
+        "file": "article/v1_b83bc5116dad6315.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
         "file": "article/v1_b97818dec03c3256.html",
         "hero": true,
         "og": true,
@@ -6001,6 +6133,13 @@
       },
       {
         "file": "article/v1_bfe1688418c76f5d.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
+        "file": "article/v1_c01b975bbcf8f168.html",
         "hero": true,
         "og": true,
         "external": false,
@@ -6343,6 +6482,13 @@
         "card": true
       },
       {
+        "file": "article/v1_d2ef4a33dcac6eaa.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
         "file": "article/v1_d35bca6d4f8a5859.html",
         "hero": true,
         "og": true,
@@ -6421,6 +6567,13 @@
       },
       {
         "file": "article/v1_d7082f6c989ae603.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
+        "file": "article/v1_d730423fa5b99739.html",
         "hero": true,
         "og": true,
         "external": false,
@@ -6665,6 +6818,13 @@
         "card": true
       },
       {
+        "file": "article/v1_e52bcfd3ca777071.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
         "file": "article/v1_e5bce5fce7160b69.html",
         "hero": true,
         "og": true,
@@ -6673,6 +6833,13 @@
       },
       {
         "file": "article/v1_e629a9a94400fcc3.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
+        "file": "article/v1_e683c09182e0d444.html",
         "hero": true,
         "og": true,
         "external": false,
@@ -6694,6 +6861,13 @@
       },
       {
         "file": "article/v1_e6c2efcc0b547532.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
+        "file": "article/v1_e822e06e2826c4e6.html",
         "hero": true,
         "og": true,
         "external": false,
@@ -6722,6 +6896,13 @@
       },
       {
         "file": "article/v1_e9489c0a0b8995cb.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
+        "file": "article/v1_e95e46551e00d6f2.html",
         "hero": true,
         "og": true,
         "external": false,
@@ -6778,6 +6959,13 @@
       },
       {
         "file": "article/v1_eb78050ef43fe0c4.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
+        "file": "article/v1_ebb7c9b5b9c232bc.html",
         "hero": true,
         "og": true,
         "external": false,
@@ -6911,6 +7099,13 @@
       },
       {
         "file": "article/v1_f119a72cfcb93420.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
+        "file": "article/v1_f2258f253b117c1f.html",
         "hero": true,
         "og": true,
         "external": false,
@@ -7183,6 +7378,13 @@
         "card": true
       },
       {
+        "file": "article/v1_fe7747aa621326d0.html",
+        "hero": true,
+        "og": true,
+        "external": false,
+        "card": true
+      },
+      {
         "file": "article/v1_fe77eeede78ea0c1.html",
         "hero": true,
         "og": true,
@@ -7244,26 +7446,33 @@
   },
   "clinical": {
     "riskCounts": {
-      "low": 323,
-      "medium": 1278,
+      "low": 334,
+      "medium": 1307,
       "high": 141
     },
-    "explicitReviewFields": 1285
+    "explicitReviewFields": 1325
   },
   "workflow": {
-    "explicitItems": 1285,
+    "explicitItems": 1325,
     "statusCounts": {
       "approved": 5,
       "correction-required": 1,
-      "published": 1279
+      "published": 1319
     },
     "correctionRequired": 1,
     "highRiskIndexWaiting": 0
   },
   "evidence": {
-    "articlesWithExplicitMetadata": 439,
-    "numericWarnings": 193,
+    "articlesWithExplicitMetadata": 462,
+    "numericWarnings": 194,
     "samples": [
+      {
+        "id": "v1_6149a65ba03c2f76",
+        "issues": [
+          "numeric-lead-body-mismatch",
+          "numeric-keypoints-body-mismatch"
+        ]
+      },
       {
         "id": "v1_47395733f241454a",
         "issues": [
@@ -7888,12 +8097,6 @@
         "id": "v1_8d51173835b67ed4",
         "issues": [
           "numeric-lead-body-mismatch"
-        ]
-      },
-      {
-        "id": "v1_ea81b5bc60600831",
-        "issues": [
-          "numeric-keypoints-body-mismatch"
         ]
       }
     ]

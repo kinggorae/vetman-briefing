@@ -1,8 +1,8 @@
 # 뉴스룸 통합 작업 큐
 
-- 생성 시각: 2026-10-21T03:16:58.071Z
-- 미처리 작업: 1807
-- 유형: correction 1 · draft-review 50 · editorial-review 1472 · feed-health 10 · image-rights 87 · source-review 187
+- 생성 시각: 2026-12-28T05:01:35.832Z
+- 미처리 작업: 1850
+- 유형: correction 1 · draft-review 50 · editorial-review 1512 · feed-health 13 · image-rights 87 · source-review 187
 
 우선순위가 높은 항목부터 처리합니다. 이 큐는 공개 상태를 자동 변경하지 않습니다.
 

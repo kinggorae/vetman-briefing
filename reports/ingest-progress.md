@@ -1,12 +1,12 @@
-# Ingest progress (2026-10-21)
+# Ingest progress (2026-12-28)
 
 - status: complete
-- started: 2026-10-21T02:48:07.087Z
-- updated: 2026-10-21T03:13:52.107Z
-- selected: 86
-- completed: 86
+- started: 2026-12-28T04:39:29.914Z
+- updated: 2026-12-28T04:58:59.441Z
+- selected: 160
+- completed: 160
 - remaining: 0
-- generated: 12
-- generation failed: 74
-- checkpoint: data/drafts/source-first-2026-10-21.json
+- generated: 27
+- generation failed: 133
+- checkpoint: data/drafts/source-first-2026-12-28.json
 

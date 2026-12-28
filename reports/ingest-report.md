@@ -1,108 +1,182 @@
 # Source-first 수집 보고서
 
-- 실행 시각: 2026-10-21T03:13:52.103Z
+- 실행 시각: 2026-12-28T04:58:59.437Z
 - 모드: write-draft
 - 소스/피드: 51/40
-- 수집 항목: 1708
-- 고유 후보: 1088
-- exact duplicate: 572
-- 기존 기사 업데이트 후보: 48
-- 관련성 제외: 204
-- 기수집(seen) 제외: 624
-- 신규 가용 후보: 264
-- draft 후보: 86
-- 생성 완료: 12
-- 생성 실패 경고: 74
-- canonical 확인 시도: 37
-- 공식 canonical 확보: 80
-- unresolved source: 6
+- 수집 항목: 1789
+- 고유 후보: 1419
+- exact duplicate: 332
+- 기존 기사 업데이트 후보: 38
+- 관련성 제외: 238
+- 기수집(seen) 제외: 266
+- 신규 가용 후보: 920
+- draft 후보: 160
+- 생성 완료: 27
+- 생성 실패 경고: 133
+- canonical 확인 시도: 68
+- 공식 canonical 확보: 145
+- unresolved source: 15
 - relay sourceUrl: 0
 
 ## draft 후보
 
-- v1_1793c2927a55c2bb · src-washington-state-veterinary-news · verified · unique · WSU alum named director of Montana Veterinary Medicine Program
-- v1_afcd13df74af658e · src-vet-candy · verified · unique · Michigan Puts $1.4 Million Behind a Plan to Bring More Veterinarians to Rural Communities
-- v1_a8dcdba3d456522e · src-washington-state-veterinary-news · unresolved · unique · WSU professor Felix Lankester elected to National Academy of Medicine
-- v1_7a9d85e208f841d6 · src-washington-state-veterinary-news · verified · unique · 2026 Quarter Century Club inductees
-- v1_47395733f241454a · src-vet-candy · verified · unique · Bird Flu Hits U.S. Mink Farm for First Time, Raising New Fears About the Next Pandemic
-- v1_ea5a7af931780f9d · src-vet-candy · verified · unique · The Healing Power of Horses: New Research Shows Equine Therapy Helps Autistic Children Feel Calmer and More Engaged
-- v1_eecb95aafb290e27 · src-veterinary-practice-news · verified · unique · One vet&#039;s approach to efficient AI use
-- v1_ddb42009dbc3e0ed · src-university-of-missouri-veterinary-news · verified · unique · From dream to discovery
-- v1_3cd031ad7959b90e · src-vet-candy · verified · unique · Hundreds of Denver Pets Receive Free Veterinary Care as Rising Costs of Living Put Pressure on Families
-- v1_86efe20efc9c851c · src-vet-candy · verified · unique · A Newborn Foal That Wouldn't Nurse Led a UC Davis Veterinarian to a Discovery That Could Change How We Understand Birth
-- v1_ef40d8687ffb47cd · src-veterinary-record · verified · unique · Mental health experiences and self‐compassion among veterinary professionals
-- v1_515e250fad948640 · src-veterinary-record · verified · unique · Understanding current practices for on‐farm management of vaginal prolapse in ewes
-- v1_64e113305c2861fc · src-veterinary-record · verified · unique · Global pet dental guidelines updated
-- v1_68adb4a39566926f · src-veterinary-record · verified · unique · CVS colleagues raise £75,000 for StreetVet
-- v1_3892f70720f21904 · src-veterinary-record · verified · unique · Handheld shock wave therapy device
-- v1_bd96448f02702c5d · src-veterinary-record · verified · unique · Veterinary nurse‐led healthcare checks for pets
-- v1_ff4f0ea7ce0268b0 · src-veterinary-record · verified · unique · ‘Animals in sport need unified veterinary advocacy’
-- v1_15eaa2b56cc0d40e · src-veterinary-record · verified · unique · From clinic to coastline
-- v1_19bf19b00d7c93b1 · src-veterinary-record · verified · unique · Ultramarathon fundraiser for charities
-- v1_e0ecbb116f39bd2a · src-veterinary-record · verified · unique · WSAVA animal welfare award winners
-- v1_14f0c4f4a7de9554 · src-veterinary-record-case-reports · verified · unique · Ultrasonographic, endocrinological, histological and cytogenetic features of true hermaphroditism in a Beetal goat
-- v1_0c14c54487614855 · src-washington-state-veterinary-news · unresolved · unique · Rescued dog finds support through network of Cougar veterinarians
-- v1_b47a2c63ec1ce5d8 · src-veterinary-record-case-reports · verified · unique · Diagnosis and surgical treatment of cutaneous neurofibroma in a goldfish (Carassius auratus)
-- v1_601fa11320811b5b · src-frontiers-in-veterinary-science · verified · unique · Functional peptide therapeutics for veterinary osteoarthritis: mechanisms, delivery systems, and translational priorities
-- v1_6f956cadf5d58ae1 · src-frontiers-in-veterinary-science · verified · unique · Development of a sandwich ELISA for recombinant feline GM-CSF and determination of its serum half-life
-- v1_565450dc8e8002bc · src-frontiers-in-veterinary-science · verified · unique · Effects of violet light exposure on aging dogs: a pilot study
-- v1_f0cbaf315b844321 · src-today-s-veterinary-business · verified · unique · Vetsource Data: Senior Pet Boom is Unlikely
-- v1_dc4865df40363c16 · src-frontiers-in-veterinary-science · verified · unique · Partners or tools? Ethical framings shape welfare research on dogs and horses in animal-assisted services
-- v1_e7c9758e62d4adf6 · src-veterinary-practice-news · unresolved · unique · Easy as One, Two, Pee: Solving Feline Housesoiling
-- v1_76dfa1ba339a3450 · src-frontiers-in-veterinary-science · verified · unique · Highly pathogenic avian influenza virus H5N1 infection in stranded porpoises and dolphins in Chile
-- v1_a0c900020b031f46 · src-frontiers-in-veterinary-science · verified · unique · Rethinking avian influenza control: a systems-oriented One Health perspective for family poultry
-- v1_972d364558cd8d6a · src-veterinary-record-case-reports · verified · unique · Submandibular odontogenic choristoma in a Boer goat
-- v1_6f4b90a1d6a9b0ad · src-veterinary-radiology-ultrasound-the-official-journal-of- · verified · unique · Low‐Field Magnetic Resonance Imaging Features of Axial Proximal Sesamoid Osteomyelitis and Intersesamoidean Ligament Rupture in a Horse
-- v1_7db36899bbb0a6f2 · src-nc-state-university · verified · unique · From a Local Animal Hospital, Kristen Folk Reports
-- v1_2aeed877f1b9364c · src-veterinary-record-case-reports · verified · unique · Serial growth plate monitoring in a 3‐month‐old Labrador retriever receiving vinblastine chemotherapy
-- v1_76d217e757fb8b77 · src-veterinary-and-comparative-oncology · verified · unique · Clinical Behaviour and Outcome of Pelvic Osteosarcoma in Dogs: A Retrospective Multicentre Analysis of 74 Cases (2007–2025)
-- v1_f7c416f2ae3203ab · src-minnesota-veterinary-biomedical-sciences-research · unresolved · unique · Metagenomic sequencing detects viruses and bacteria in a cross-sectional clinical cohort of undifferentiated febrile illness in Nigeria
-- v1_cd841123a70e3d0a · src-veterinary-clinical-pathology · verified · unique · What Is Your Diagnosis? Pulmonary Mass in a Cat
-- v1_adfae6ec5892794c · src-veterinary-clinical-pathology · verified · unique · Evaluation of an Immunoturbidometric Assay for Measurement of Total Adiponectin Concentration in Equine Serum Samples
-- v1_c9c0051bd9ac029b · src-veterinary-clinical-pathology · verified · unique · Persistent Erythrocytosis in a Dog With a Spinal Sclerosing Paraganglioma
-- v1_f885b7096386ef10 · src-veterinary-clinical-pathology · verified · unique · Analytical Validation of an Automated Point‐of‐Care Immunoassay for the Measurement of Canine Pancreatic Lipase Immunoreactivity Concentration (Vcheck cPL 2.0)
-- v1_c3e996a0802976ad · src-veterinary-clinical-pathology · verified · unique · Regression Using 20 Samples to Harmonize a Point‐of‐Care Analyzer With a Commercial Laboratory Analyzer for Feline Plasma Biochemistry Testing
-- v1_2cbe13d5351daff8 · src-veterinary-clinical-pathology · verified · unique · The Effect of Lipemia on Insulin and Adiponectin Measurement in Equine Blood Samples
-- v1_a0829875521aeb93 · src-npj-veterinary-sciences · verified · unique · Perceived risk and vaccine confidence as drivers for vaccination of calves against bovine respiratory disease: a configurational approach
-- v1_14a1e7f3b2150024 · src-veterinary-practice-news · verified · unique · Resolve GI upsets and manage stress
-- v1_d455ec77288bb6a9 · src-veterinary-practice-news · verified · unique · Healthy stool in as little as 24 hours
-- v1_358c05b54fe05f20 · src-virginia-tech-veterinary-college-news · verified · unique · Beloved pet cat in clinical remission from cancer with new radiation application, Petco Love support
-- v1_d3840637a0ee771f · src-veterinary-dermatology · verified · unique · Canine Sarcoidosis Treated Successfully With Oclacitinib: A Case Report
-- v1_3336f1f1cc6a82f6 · src-veterinary-dermatology · verified · unique · Clinical, Histopathological and Epidemiological Features of Dorsal Melanotrichia of Poodles and Poodle Crosses
-- v1_3053a2473bbe0345 · src-veterinary-dermatology · verified · unique · Cutaneous Equine Sarcoidosis: A Case Series and Investigation Into a Potential Association With Equine Gammaherpesviruses‐2 and ‐5 in 30 Equids
-- v1_3c507a45d57ffb83 · src-veterinary-dermatology · verified · unique · Epidemiology of Canine Cutaneous Histiocytoma: Insights From Age and Topographic Clustering
-- v1_fc948471722977eb · src-veterinary-dermatology · verified · unique · Standardising Assessment of Superficial Pyoderma in Dogs: Proposal of a Severity Score
-- v1_182ac0bf70c13674 · src-veterinary-dermatology · verified · unique · Prevalence of Antimicrobial Use in Small Animal Dermatology Referral Practices in the United States
-- v1_0d7961188e33cd83 · src-veterinary-dermatology · verified · unique · Treatment Choices for Acute Canine Otitis Externa in Sweden, Finland and Norway: A Comparative Study With a Focus on Antibiotic Use
-- v1_fb9371c4245f5172 · src-veterinary-dermatology · verified · unique · Therapeutic Outcomes and Owner Assessment in Canine Sebaceous Adenitis Across Breeds: A Multicentre Retrospective Analysis and Owner Survey
-- v1_986d8c78aa3a856f · src-veterinary-dermatology · verified · unique · Screening Equine Skin and Mucous Membranes for Carriage of Coagulase‐Positive Staphylococci
-- v1_90ef67c01f095da6 · src-veterinary-dermatology · verified · unique · Fibroepithelial Polyps of the Ear Canal in Dogs: A Retrospective Analysis of 17 Cases
-- v1_29a6dc41f1d90d34 · src-veterinary-record-case-reports · verified · unique · Total duplication of the femur and polydactyly in the same limb of a Korean native calf
-- v1_d9023f81922fb5a8 · src-veterinary-record-case-reports · verified · unique · Computed tomographic characterisation and surgical management of a caudal mediastinal paraoesophageal abscess with associated pneumonia in a dog
-- v1_7233e89912a9ad17 · src-veterinary-record-case-reports · verified · unique · Long‐term survival following surgical resection of pleomorphic rhabdomyosarcoma of the urinary bladder in a dog
-- v1_6b9c5c9db329a037 · src-veterinary-record-case-reports · verified · unique · Necrotic adrenal myelolipoma in a geriatric dog
-- v1_8339869d42721cd2 · src-veterinary-record-case-reports · verified · unique · Suspected hyperthyroidism‐associated myoclonus in a cat
-- v1_b4ae16f3a6459602 · src-veterinary-record-case-reports · verified · unique · Acute kidney injury in a dog after ingestion of homemade modelling dough containing cream of tartar (potassium bitartrate)
-- v1_a3df60a85eee4588 · src-vet-candy · verified · unique · Dechra Brings Laverdia® (verdinexor tablets), the First and Only FDA-Approved Oral Treatment for Dogs Diagnosed with Lymphoma
-- v1_cf732359bd341614 · src-virginia-tech-veterinary-college-news · verified · unique · VMCVM Pet Spotlight: Kasey
-- v1_fc179ea23b009067 · src-veterinary-and-comparative-oncology · verified · unique · Comparative Phenotypic and Molecular Characterisation of Feline Oral Squamous Cell Carcinoma Cell Lines Reveals Marked Biological Heterogeneity
-- v1_1174b7338b66eda6 · src-veterinary-and-comparative-oncology · verified · unique · Toxicity of Cytarabine Intravenous Constant Rate Infusion in Cats With Lymphoma
-- v1_59f3af694c98ef7d · src-veterinary-and-comparative-oncology · verified · unique · CT‐Based Radiomic Features Predict Cervical Lymph Node Metastasis in Dogs With Oral Malignancy: A Machine Learning Study Using Leave‐One‐Patient‐Out Cross‐Validation
-- v1_1d6102e3a522b3fd · src-veterinary-and-comparative-oncology · verified · unique · Safety and Feasibility of Infusing Ex Vivo Expanded Allogeneic Canine Natural Killer Cells for the Treatment of Metastatic Solid Tumours
-- v1_242748efc0a04398 · src-veterinary-and-comparative-oncology · verified · unique · Sentinel Lymph Node Mapping Identifies Variable Cervical Drainage and Metastatic Nodes Outside Traditional Sampling Sites in Canine Oromaxillofacial Tumours
-- v1_faec4209a03ea1d6 · src-veterinary-and-comparative-oncology · verified · unique · Comparison of Aerosolised and Traditional Tumour Margin Inking: A Prospective Blinded Histopathological Review in Canine Skin Tumours
-- v1_69a18199179be129 · src-minnesota-veterinary-biomedical-sciences-research · unresolved · unique · Letter to the editor
-- v1_a892ca0decf62aab · src-veterinary-clinical-pathology · verified · unique · Stability of Complete Blood Count Parameters in Rats and Rabbits: Impact of Blood Sampling Volume and Storage Time on Analytical Reliability
-- v1_d171c7012ea3763c · src-veterinary-clinical-pathology · verified · unique · What Is Your Diagnosis? Flank Mass from a Gelding
-- v1_11eff5a2d762df52 · src-veterinary-clinical-pathology · verified · unique · What Is Your Diagnosis? Cervical Mass in a Timber Rattlesnake
-- v1_4b12a4ef747f74fd · src-veterinary-clinical-pathology · verified · unique · Life‐Stage–Specific Hematological Profiles in Yellow Mealworm Beetles (Tenebrio molitor): Reference Intervals and Hemocyte Characterization
-- v1_0953e234ff0d77bd · src-virginia-tech-veterinary-college-news · verified · unique · VMCVM Pet Spotlight: Willie
-- v1_615540093fb5af2d · src-virginia-tech-veterinary-college-news · verified · unique · ‘Wild child’ dog recovers from poisoning with help from the Veterinary Teaching Hospital
-- v1_4c11362e964fb022 · src-today-s-veterinary-nurse · verified · unique · How to Place Nasogastric and Nasoesophageal Feeding Tubes
-- v1_731df36a9942a44b · src-virginia-tech-veterinary-college-news · verified · unique · How Virginia Tech became the voice of veterinary data
-- v1_e406a9f1a93073f0 · src-virginia-tech-veterinary-college-news · verified · unique · VMCVM Staff Spotlight: Alexandra Fox
-- v1_76e7b006a522ff1e · src-virginia-tech-veterinary-college-news · verified · unique · That itches! A guide to canine hot spots
-- v1_13ab70e87a1190f4 · src-virginia-tech-veterinary-college-news · verified · unique · Breaking the parasite&#39;s code
-- v1_13e550bbd4c780ea · src-virginia-tech-veterinary-college-news · verified · unique · Lawyer turned state veterinarian brings crisis leadership to Virginia Tech
-- v1_3988a6eda42b8b64 · src-virginia-tech-veterinary-college-news · verified · unique · Equine medical center&#39;s indoor arena helps clinician diagnose lameness in competitive horse
-- v1_be0ca5eeb3e4454b · src-minnesota-veterinary-biomedical-sciences-research · unresolved · unique · Note from Editor
+- v1_63970d50898832fc · src-pubmed · verified · unique · Integrated in silico and in vivo characterization of trypsin inhibitor-like (TIL) proteins from Rhipicephalus microplus as vaccine candidates.
+- v1_5e71f8f3451905c6 · src-pubmed · verified · unique · Formulation optimization and in vitro/vivo evaluation of dexmedetomidine hydrochloride sublingual films prepared by hot-melt extrusion technology.
+- v1_c0c1c89767b51ddb · src-pubmed · verified · unique · The bile acid-microbiome-immunity axis in dogs: bile salt hydrolases at the interface of microbial metabolism and intestinal homeostasis.
+- v1_b16f6a49acf27256 · src-veterinary-sciences · verified · unique · Veterinary Sciences, Vol. 14, Pages 26: Hepatic Bile Duct-to-Arteriole and Bile Duct-to-Portal Tract Ratios in Dogs with Normal Hepatic Histology
+- v1_b76f2bf0b2cbe671 · src-veterinary-sciences · verified · unique · Veterinary Sciences, Vol. 13, Pages 1420: Infectious Reproductive Failure in Equids: A PRISMA-ScR-Guided Evidence Map of the MEDLINE-Indexed Literature (1945&ndash;2026)
+- v1_252e6470123117b1 · src-animals · verified · unique · Animals, Vol. 16, Pages 4097: Clinicopathologic Features of Feline Infectious Peritonitis: A Retrospective Study of 1719 Suspected Cases
+- v1_73ed024c745317ad · src-veterinary-sciences · verified · unique · Veterinary Sciences, Vol. 14, Pages 25: Zidovudine Combined with Sanguinarine Chloride or Cinnamaldehyde Alleviates Klebsiella pneumoniae-Induced Mitochondrial Damage by Regulating Mitophagy and Energy Homeostasis
+- v1_d0f93f184d85fa06 · src-veterinary-sciences · verified · unique · Veterinary Sciences, Vol. 14, Pages 23: Retrograde Propulsion of a Urethrolith into the Urinary Bladder Using a Foley Catheter Balloon During Cystotomy in a Female Dog
+- v1_db73f7566b9c4458 · src-veterinary-sciences · verified · unique · Veterinary Sciences, Vol. 13, Pages 1412: Diagnostic and Potential Therapeutic Immunohistochemical Targets (CD117, HER2, and EZH2) in Canine and Feline Urothelial Carcinomas
+- v1_4612f3e6f15b5fe7 · src-veterinary-sciences · verified · unique · Veterinary Sciences, Vol. 14, Pages 12: Detection of Leishmania infantum DNA in Wild Boars (Sus scrofa) from Eastern Spain: An Exploratory Epidemiological Study
+- v1_5edccab24bb53146 · src-animals · verified · unique · Animals, Vol. 17, Pages 31: African Swine Fever Vaccines: Platform Progress, Recent Field Use, and Research Priorities
+- v1_9ad50a3cf300c621 · src-veterinary-sciences · verified · unique · Veterinary Sciences, Vol. 13, Pages 1407: Antimicrobial Practices and Bacterial Resistance in Companion Animals in Tunisia: Implications for a One Health Approach
+- v1_90e7f7e4ee4b5436 · src-veterinary-sciences · verified · unique · Veterinary Sciences, Vol. 13, Pages 1406: Shamonda Virus Beyond Species Barriers: A Critical One Health Review Highlighting the First Reported Human Case in France
+- v1_40695075b6e89ff6 · src-veterinary-sciences · verified · unique · Veterinary Sciences, Vol. 14, Pages 32: Seminal Plasma Metabolomics Identifies Taurine as a Potential Regulator of Donkey Sperm Quality
+- v1_48117de8837b81ba · src-veterinary-sciences · verified · unique · Veterinary Sciences, Vol. 14, Pages 5: PCV2, PCV3 and P1 in Pigs and Cattle from Jiangsu and the Qinghai&ndash;Tibet Plateau: PCR Detection Patterns and PCV2 Genomic Relationships Across Regions and Hosts
+- v1_22ff71f26a29d137 · src-animals · verified · unique · Animals, Vol. 17, Pages 68: Diversity of Prevalence and Antimicrobial Resistance Patterns of Salmonella Isolated from Chickens in Markets and Slaughterhouses in Thailand and China
+- v1_ab9b21e9a977cdde · src-veterin-rn-medic-na · verified · unique · Diagnostic utility and method agreement of a portable analyser for haemoglobin and haematocrit testing in dogs
+- v1_954c2d689597131b · src-animals · verified · unique · Animals, Vol. 16, Pages 4101: Molecular Survey of Viral Pathogens Associated with Lethal Enteritis and Gastroenteritis in Dogs in Israel
+- v1_02e05149ff07c601 · src-animals · verified · unique · Animals, Vol. 17, Pages 51: A Comparative Analysis of Exercise Performance in Horses with and Without Pathological Heart Murmurs
+- v1_65ccc18f3f6e2024 · src-animals · verified · unique · Animals, Vol. 17, Pages 50: FAMACHA, Packed Cell Volume, and Fecal Egg Count as Complementary Tools for Anemia and Gastrointestinal Nematode Monitoring in Small Ruminants: A Systematic Review and Future Directions
+- v1_c6794a24e7a629a0 · src-animals · verified · unique · Animals, Vol. 17, Pages 80: In Vitro Ruminal Fermentation, Methane Production, and Kinetic Modeling of Diets Containing Essential Oil-Enriched Extruded Urea Using Bovine Rumen Inoculum
+- v1_8bd2e39d3a9cc708 · src-animals · verified · unique · Animals, Vol. 17, Pages 79: Genome-Wide Identification and Expression Profiling of the Kr&uuml;ppel-like Factor Gene Family in Sheep (Ovis aries) and KLF4 as a Candidate Regulator of Ovine Adipogenesis
+- v1_8bb5a182a7cd412f · src-animals · verified · unique · Animals, Vol. 17, Pages 27: Owners&rsquo; Experiences and Barriers to Seeking Professional Support for the Management of Problem Behaviours in Domestic Rabbits (Oryctolagus cuniculus)
+- v1_6482ec413cfcba76 · src-animals · verified · unique · Animals, Vol. 17, Pages 75: A Qualitative Study on the Legal and Social Experiences of Owners of Banned Dog Breeds
+- v1_19499561b77ed362 · src-veterin-rn-medic-na · verified · unique · Dynamics and evaluation of hygienic behaviour in honeybee colonies using an entomological needle and a pin test unit (STAMP)
+- v1_7917319e248077bb · src-journal-of-veterinary-internal-medicine · unresolved · unique · Expanding the genetic and clinical spectrum of mucopolysaccharidosis type I in dogs by identification of three novel pathogenic IDUA variants
+- v1_dcd1bae1af4d9bd2 · src-pubmed · verified · unique · Clinical application of a ventral approach for zygomatic sialoadenectomy in a dog with mucoepidermoid carcinoma.
+- v1_b0c1a88ebfe5269d · src-pubmed · verified · unique · Effect of injectate volume on distribution following ultrasound-guided lateral quadratus lumborum injection in canine cadavers.
+- v1_578788546846a32b · src-cornell-college-of-veterinary-medicine-news · verified · unique · Veterinary college opens its doors to physician trainees
+- v1_6708c0da90e542d0 · src-pubmed · verified · unique · Field-based characterization of serum cytokine profiles in EHV-1 PCR-positive neonatal foals.
+- v1_6e3e5aded9680c7a · src-pubmed · verified · unique · Artefactual changes in Hounsfield unit values in feline whole-body computed tomography.
+- v1_791c8595cf78493f · src-pubmed · verified · unique · NSUN2-dependent 5-methylcytosine modification regulates influenza A virus gene expression and genomic packaging.
+- v1_755210fca38e603d · src-ivc-journal · verified · unique · Acupuncture for Peripheral Nerve Injuries in Veterinary Patients
+- v1_148786ae33a58ace · src-journal-of-veterinary-internal-medicine · unresolved · unique · Association of antithrombotic therapy with survival of cats with acute cytauxzoonosis
+- v1_f6ca41c48beda847 · src-cornell-college-of-veterinary-medicine-news · verified · unique · Stepping into the hardest moments: Training the next generation of veterinary social workers
+- v1_725a872f354b4ef9 · src-journal-of-veterinary-internal-medicine · unresolved · unique · Giant aneurysm of the left atrium and appendage in a cat with a hypertrophic cardiomyopathy phenotype
+- v1_f6d8b36c3a0aee08 · src-pubmed · verified · unique · Fed-batch production of antiviral "OP7 chimera" defective interfering influenza A particles.
+- v1_1afeedbc980c9b64 · src-journal-of-veterinary-internal-medicine · unresolved · unique · Acute and chronic exposure to increased air quality health index is associated with lung inflammation in horses
+- v1_9fcc96e17b3eb38c · src-veterinary-and-comparative-oncology · verified · unique · Canine Immune Response Evaluation Criteria in Solid Tumours (ciRECIST): A Consensus Modification of the Veterinary Cooperative Oncology Group (cRECIST v1.0) for Use in Canine Trials Testing Immunotherapeutics
+- v1_f2258f253b117c1f · src-veterinary-evidence · unresolved · unique · Efficacy of clicker training novel behaviours in dogs
+- v1_e9d1db32b0a083ed · src-vet-practice-magazine · verified · unique · New study sharpens vets&#8217; approach to canine OA pain
+- v1_1007ccbac8637274 · src-ivc-journal · verified · unique · Chiropractic Help for Spondylosis in Cats
+- v1_49dd7c65e75754c3 · src-journal-of-veterinary-internal-medicine · unresolved · unique · Frequency of the STAT5BN642H mutation in feline indolent T cell neoplasms
+- v1_0e70483054e10a42 · src-vet-candy · verified · unique · Two Dogs, One Extraordinary Veterinarian, and a $3 Million Gift to the Future of Veterinary Cancer Care
+- v1_53d4613c103906f3 · src-pubmed · verified · unique · Comparison of three immunoassays for measurement of feline insulin concentrations and investigation of the stability of feline insulin in EDTA plasma.
+- v1_4258189cb37948b0 · src-journal-of-veterinary-internal-medicine · unresolved · unique · Correction to: Effect of simethicone on visualization quality and capsule transit time during video capsule endoscopy in healthy dogs
+- v1_1d92f16ce9cfff21 · src-vet-candy · verified · unique · Unsung Holiday Heroes: Celebrating the Veterinarians and Techs Who Sacrifice Their Christmas for Animal Care!
+- v1_95139ae82a709429 · src-washington-state-veterinary-news · verified · unique · Meet the Class of 2027: Hanna Sihler
+- v1_346f30b02e13c8d0 · src-veterinary-record-case-reports · verified · unique · Correction of unilateral lateral patellar luxation in a 30‐month‐old miniature Shetland stallion with femoral trochlear sulcoplasty and medial imbrication: 5‐year clinical and radiological follow‐up
+- v1_b13b71fe92f063dc · src-vet-practice-magazine · verified · unique · New treatment for sarcoptic mange management
+- v1_293a2ab23f0efd84 · src-veterinary-medicine-and-science · verified · unique · Correction to “Toxoplasma Gondii in Ethiopia: A Systematic Review and Meta‐Analysis of Infection Prevalence and Associated Risk Factors in Humans and Animals”
+- v1_0f090afca9bb9719 · src-veterinary-medicine-and-science · verified · unique · Molecular Detection of Coronavirus in Bats From Selected Districts of Central and Eastern Nepal
+- v1_76b104682aa49f66 · src-vet-candy · verified · unique · Working Through the Holidays? Here’s How Veterinary Professionals Can Make It Actually Fun
+- v1_fcbfd1f3ce26cd75 · src-veterinary-dermatology · verified · unique · Histological Regression of Neoplasia Associated With Lokivetmab and Concurrent Immunomodulatory Therapies in Two Dogs With Canine Cutaneous Epitheliotropic T‐Cell Lymphoma
+- v1_a035b700d808268e · src-veterinary-ophthalmology · verified · unique · Conjunctival Bacterial Flora, Antimicrobial Susceptibility, and Bilateral Colonization Patterns in Apparently Healthy Athletic Horses in Ibadan, Nigeria
+- v1_f194c581f3e54f11 · src-veterinary-record · verified · unique · The polysaccharide Pullulan improves the initial steps of allergen‐specific immunotherapy in dogs
+- v1_198add449c0359b2 · src-veterinary-ophthalmology · verified · unique · Use of Cross‐Linked Hyaluronic Acid for Non‐Surgical Correction of Juvenile Entropion and Trichiasis in 11 Dogs and 3 Cats
+- v1_621b38935bdbe11e · src-veterinary-ophthalmology · verified · unique · Clinical and Diagnostic Findings in Cane Corso Dogs With a Phenotype Suggestive of Dental‐Skeletal‐Retinal Anomaly
+- v1_86fb427fcecea0c5 · src-veterinary-record · verified · unique · Safety of and serological response to a new canine distemper‐parvovirus combination vaccine in domestic ferrets
+- v1_21719446c16195d2 · src-veterinary-record · verified · unique · Selected highlights from other journals
+- v1_7998858fa2f77c95 · src-veterinary-record · verified · unique · Interpreting venous partial pressure of carbon dioxide in dogs with chronic kidney disease
+- v1_aba5a68359b2780b · src-veterinary-record · verified · unique · Indication for use of Bluevac expanded
+- v1_92c747aa51a9609c · src-veterinary-record · verified · unique · Pain management for cats with osteoarthritis
+- v1_483d130a374947d5 · src-veterinary-record · verified · unique · Medicines Update: November 2026
+- v1_d2b56570c007952e · src-journal-of-veterinary-internal-medicine · unresolved · unique · Equid hepatitis B virus in histopathologically altered liver samples from horses and donkeys
+- v1_aff38dec224b97b2 · src-veterinary-practice-news · verified · unique · Bionet VetEase in Practice: A Live Demonstration of Three Cryotherapy Modes
+- v1_5aef6aa82e7af3d1 · src-veterinary-radiology-ultrasound-the-official-journal-of- · verified · unique · Diagnosis and Management of Primary Femoral Hemangiosarcoma in a Cat
+- v1_467ec6848f6ae9ad · src-journal-of-veterinary-internal-medicine · unresolved · unique · Tutorial for the revised Cochrane risk-of-bias tool in veterinary trials: responses, examples, and explanations for domain 1 (bias from the randomization process)
+- v1_810c8a9c7ffa2392 · src-journal-of-veterinary-internal-medicine · unresolved · unique · Correction to: Retrospective study of blood culture isolates, antimicrobial sensitivity, and survival factors from 243 neonatal foals in Normandy (France)
+- v1_99c34c7612fa06c3 · src-journal-of-veterinary-internal-medicine · unresolved · unique · Use of the TASK-1 potassium channel inhibitor doxapram in horses with acute or chronic atrial fibrillation
+- v1_8a538cc052dcaad0 · src-veterinary-record-case-reports · verified · unique · Mesenteric volvulus in two cats
+- v1_1bd3e852c495cf71 · src-veterinary-record-case-reports · verified · unique · Unusual MRI findings in hepatic encephalopathy secondary to congenital portosystemic shunt in an elderly dog
+- v1_b22d1379bcad1f09 · src-veterinary-record-case-reports · verified · unique · Hypertrophic osteopathy associated with a wooden thoracic foreign body in a Huntaway dog
+- v1_ab3b92a3f41c40e0 · src-veterinary-record-case-reports · verified · unique · Progression of gastric instability to dilatation‐volvulus in a Bernese mountain dog
+- v1_199ea6e1ab3856fd · src-veterinary-medicine-and-science · verified · unique · Morphometric and Histopathological Characterization of the Apicomplexan Parasite Eimeria magna Infecting Domestic Rabbits (Oryctolagus cuniculus)
+- v1_d8f482b614cf0816 · src-nc-state-university · verified · unique · CVM Poultry Expert’s Microscope Idea Leads to Chancellor’s Innovation Fund Award
+- v1_8131d496fde18615 · src-veterinary-record · verified · unique · Ionised and total magnesium concentrations in healthy senior cats and cats with chronic kidney disease
+- v1_f17a6c129db5f9ac · src-veterinary-record-case-reports · verified · unique · Longitudinal changes in canine multifocal retinopathy caused by a BEST1 mutation in Dogue de Bordeaux: Clinical, optical coherence tomography and electroretinography investigation
+- v1_197bbd207abeb9b9 · src-ivc-journal · verified · unique · Healthy Aging: Insights from the Dog Aging Project
+- v1_29593d1288ac3ed2 · src-veterinary-radiology-ultrasound-the-official-journal-of- · verified · unique · Computed Tomographic Finding of Concurrent Ectopic Horseshoe Kidney, Duplicated Caudal Vena Cava, and Caudal Regression Syndrome in a Dog
+- v1_026c5adf432dbd80 · src-sciencedaily · verified · unique · A bizarre contagious cancer is spreading from fish to fish
+- v1_14e268a9ac92bebd · src-veterinary-record-case-reports · verified · unique · An uncommon manifestation of canine myasthenia gravis: bilateral upper eyelid ptosis in an Old Tyme English bulldog
+- v1_e147625e9a3c5a1c · src-veterinary-record-case-reports · verified · unique · Radioulnar synostosis and humeroulnar incongruity as complications of the surgical management of a radial and ulnar fracture in a growing dog
+- v1_d2ef4a33dcac6eaa · src-vet-candy · verified · unique · The Gift of a Healthy Pet: How Firehouse Animal Health Centers Is Making a Difference for Families in Need
+- v1_3bc6cb1af5aef240 · src-veterinary-clinical-pathology · verified · unique · Letter to the Editor, Veterinary Clinical Pathology Journal: Lessons for Human and Veterinary Laboratories From a Recently Publicized Human Medical Laboratory Problem
+- v1_e9b68779204a1a54 · src-vet-candy · verified · unique · The Discovery That Changed the Rules: UC Davis Veterinarian Dr. Jane Sykes Wins 2026 Canine Health Discovery of the Year
+- v1_1430a0c95f482601 · src-veterinary-and-comparative-oncology · verified · unique · Development and Clinical Validation of a Deep Learning‐Based Auto‐Segmentation Model for Target and Organ‐at‐Risk Delineation in Radiotherapy Planning of Canine and Feline Nasal Carcinoma
+- v1_495241795eb3a26b · src-veterinary-ophthalmology · verified · unique · Accuracy of Intraocular Pressure Measurement Collected by Clients Using iCare TONOVET Pet Tonometer in Healthy Dogs
+- v1_c53ba31825ff5608 · src-veterinary-ophthalmology · verified · unique · In Vivo Assessment of Optic Nerve Head and Peripapillary Vascular Density in Canine Primary Angle‐Closure Glaucoma Using Optical Coherence Tomography Angiography
+- v1_7003aca0c1eadbb5 · src-veterinary-practice-news · verified · unique · Farm Bill passes Congress, advancing key veterinary priorities
+- v1_7c28aecebb1a5292 · src-ivc-journal · verified · unique · Si Junzi Tang for Digestive Support and Low Energy in Companion Animals
+- v1_379627d38cc9fd14 · src-veterinary-record · verified · unique · A cross‐sectional study exploring associations between psychological safety, employee turnover intention and feedback skills in veterinary organisations
+- v1_e7570df1a347d33b · src-veterinary-record · verified · unique · In Brief
+- v1_f6a888e3acf9665e · src-ivc-journal · verified · unique · The Complexity of GI Disease in Dogs and Cats: Why a Multi-Faceted Diagnostic Approach Matters
+- v1_9171cbbc7007efbd · src-vet-candy · verified · unique · Murray State’s Veterinary School Faces $4 Million Construction Change as Accreditation Plans Evolve
+- v1_56d16add479ef1a8 · src-veterinary-radiology-ultrasound-the-official-journal-of- · verified · unique · Comparative Evaluation of a Reusable Universal Head Immobilization Method for Radiotherapy in Dogs of Various Breeds and Cats
+- v1_cad6b4ad798e0e46 · src-vet-practice-magazine · verified · unique · Insurance brand celebrates top dogs at The Dogie Awards and fetches pet insurance double win
+- v1_a4022e8813d37ac2 · src-veterinary-evidence · unresolved · unique · Is meloxicam more efficacious than aspirin in reducing lameness scores in dogs with osteoarthritis?
+- v1_0212dc0ad068c853 · src-veterinary-record-case-reports · verified · unique · Suspected rocuronium‐induced hypersensitivity in a pony and its successful management with sugammadex
+- v1_bc2676c8a52a3446 · src-washington-state-veterinary-news · verified · unique · Meet the Class of 2027: Jordan Johnson
+- v1_7f747656af7aff29 · src-veterinary-record-case-reports · verified · unique · Successful athletic performance after mesh herniorrhaphy in a 6‐month‐old Standardbred colt with a Morgagni diaphragmatic hernia
+- v1_9adb75b9c2783a9d · src-veterinary-medicine-and-science · verified · unique · Case Report: d‐Penicillamine‐Induced Nephrotic Syndrome in a Dog
+- v1_987c2eca1d962871 · src-frontiers-in-veterinary-science · verified · unique · Antimicrobial resistance and virulence-associated traits of a bile-derived Klebsiella oxytoca isolate from a dog with gallbladder mucocele
+- v1_e277e48873a0efc5 · src-frontiers-in-veterinary-science · verified · unique · Infrared pupillometry in veterinary medicine: neurobiological basis, clinical applications, and translational challenges
+- v1_70ca86e8ac62789c · src-veterinary-radiology-ultrasound-the-official-journal-of- · verified · unique · Measurements and Visibility of the Extrahepatic Biliary Tract on Computed Tomography in 96 Cats Without Clinical or Biochemical Evidence of Hepatobiliary Disease
+- v1_bd78c1507c1154a9 · src-veterinary-dermatology · verified · unique · Clinical, Histopathological and Phenotypic Characterisation of Cutaneous Non‐Epitheliotropic T‐Cell Lymphoma Associated With Widespread Metastasis in a Cat
+- v1_ac54bab3e3eb37bd · src-texas-a-m-vmbs-news · verified · unique · Temple Grandin Shares Lessons In Animal Welfare With Texas A&#038;M Veterinary Students
+- v1_78770b44490d264e · src-veterinary-ophthalmology · verified · unique · Time to Clinical Recovery as a Prognostic Indicator in Canine Neurogenic Keratoconjunctivitis Sicca: A Peripheral Nerve Injury Perspective
+- v1_9f4cbe7c166ca186 · src-veterinary-medicine-and-science · verified · unique · A Case of Intestinal Hyperammonemia Secondary to Salmonellosis in a 7‐Year‐Old Arabian Gelding
+- v1_54a4fbd1acbb8a01 · src-dr-andy-roark · verified · unique · Wellbeing Interventions &#038; Strategies for the Veterinary Team
+- v1_b6c2184d6cbdf6bb · src-veterinary-ophthalmology · verified · unique · From Trauma to Blindness: Phacoclastic Uveitis in a Captive Rhea (Rhea americana)
+- v1_9cb82152ff7916d7 · src-cornell-college-of-veterinary-medicine-news · verified · unique · An end of year message from Dean McArt
+- v1_92187f37482372c2 · src-vet-candy · verified · unique · Meet the Grey Vets: What Happens When You Graduate Vet School but Haven’t Passed the NAVLE?
+- v1_45e241012963d2aa · src-veterinary-dermatology · verified · unique · Response to ‘Non‐Malassezia Fungal Otitis Externa in Dogs and Cats: The Unresolved Question of Infection Versus Colonisation’ by Di Zhang
+- v1_0c906c2fafca27df · src-veterinary-dermatology · verified · unique · Non‐Malassezia Fungal Otitis Externa in Dogs and Cats: The Unresolved Question of Infection Versus Colonisation
+- v1_e175f22f65a053d1 · src-nc-state-university · verified · unique · FDA Awards $1 Million Innovation Grant to NC&#160;State Team to Create Small Ruminant Pharmacology Center
+- v1_3ad3247111475d53 · src-veterinary-ophthalmology · verified · unique · Corneal Stromal Abscess in a Broad‐Snouted Caiman (Caiman latirostris): Clinical, Ultrasonographic and Histopathological Correlation
+- v1_a320c5d411acd081 · src-ivc-journal · verified · unique · 3 Steps to Support Canine and Feline Ocular Health
+- v1_47dab399a6a5da84 · src-veterinary-medicine-and-science · verified · unique · Maxillary Odontogenic Myxoma in a Cat: Aggressive Clinical Behaviour Despite Benign Histopathological Features
+- v1_6e91a8adfab6bcc7 · src-vet-practice-magazine · verified · unique · Hill’s Prescription Diet Derm Complete: Your clinically tested nutritional solution to help manage the itchy, allergic adult dogs
+- v1_b13ec5aa7806daa0 · src-ivc-journal · verified · unique · Experimental Compounds Offer New Insights Into Cancer Therapy
+- v1_3f8c0d78f0219b99 · src-university-of-florida-veterinary-news · unresolved · unique · A cancer vaccine for dogs might offer clues for the disease in people
+- v1_1c4133715cc9d78f · src-ivc-journal · verified · unique · Achieving Longevity in Dogs by Targeting Cellular Health
+- v1_0d858bdb4344401e · src-vet-practice-magazine · verified · unique · Study connects dog and human longevity patterns
+- v1_d47275204fca0bc2 · src-virginia-tech-veterinary-college-news · verified · unique · Winter’s hidden hazards: Keeping pets safe from common poisons
+- v1_035a10062b3e7c66 · src-veterinary-radiology-ultrasound-the-official-journal-of- · verified · unique · High‐Field MRI Assessment for Differentiating Thoracolumbar Intervertebral Disc Extrusion and Protrusion in Dogs <20 kg: A Blinded Multi‐Reader Retrospective Study
+- v1_9072b2418282e6f2 · src-veterinary-radiology-ultrasound-the-official-journal-of- · verified · unique · Computed Tomographic Imaging Features of Sterile Steroid‐Responsive Lymphadenitis in Dogs
+- v1_f9030722556ed8bd · src-veterinary-radiology-ultrasound-the-official-journal-of- · verified · unique · Indirect Computed Tomographic Lymphography Using Subcutaneous Metatarsal Injection Successfully Opacifies the Thoracic Duct in Healthy Cats
+- v1_95cba2051bb81903 · src-sciencedaily · verified · unique · Your pet may not be the stress reliever you think it is
+- v1_bd7469e876819f1b · src-vet-candy · verified · unique · Could Regenerative Medicine Transform Feline Kidney Disease? New Research Explores Hybrosome Therapy in Cats
+- v1_e822e06e2826c4e6 · src-washington-state-veterinary-news · verified · unique · Meet the Class of 2027: Haley (Wyrick) Kaepernick
+- v1_c379d6bb06200660 · src-veterinary-dermatology · verified · unique · Efficacy and Safety of Atinvicitinib for the Treatment of Canine Allergic Dermatitis: A 28‐Day Placebo‐Controlled Study
+- v1_1322d71992e75cc7 · src-virginia-tech-veterinary-college-news · verified · unique · VMCVM Pet Spotlight: Keppra
+- v1_56299b8352e4afa5 · src-frontiers-in-veterinary-science · verified · unique · Case Report: Taenia crassiceps cysticercosis in lemurs: lethal outcome of a previously reported case in Lemur catta and review of the literature
+- v1_843d1e1bb250d3f5 · src-dr-andy-roark · verified · unique · The Most Vital Step for Treating Reptiles
+- v1_896a44044c3c19ed · src-veterinary-radiology-ultrasound-the-official-journal-of- · verified · unique · Gadoterate Meglumine (Dotarem) and Gadodiamide (Omniscan) Have Comparable Efficacy and Short‐Term Safety for High‐Field Magnetic Resonance Imaging of the Canine Brain
+- v1_4f3dd455873f7acc · src-veterinary-radiology-ultrasound-the-official-journal-of- · verified · unique · Ultrasonographic Findings in Confirmed or Presumed Feline Infectious Peritonitis Before and After Antiviral Treatment
+- v1_45549c80cd79e3a8 · src-veterinary-radiology-ultrasound-the-official-journal-of- · verified · unique · Magnetic Resonance Imaging Findings in the Brains of Horses With Equine Protozoal Myeloencephalitis
+- v1_ccb7300c77242992 · src-virginia-tech-veterinary-college-news · verified · unique · Virginia Tech&#39;s breadth, depth of study on display at Focused Ultrasound Foundation event
+- v1_1a5d236467dbdfb7 · src-veterinary-medicine-and-science · verified · unique · Short‐Term Changes in Behaviour, Hematobiochemical Profiles and Digestive Parameters Following Routine Odontoplasty in Young Horses
+- v1_fba442bd63bcf4e6 · src-veterinary-medicine-and-science · verified · unique · Alfalfa and Pelleted Diets With or Without Nutritional Supplements Improve the Productivity in Male Guinea Pigs
+- v1_28f6806ad0beffaa · src-cornell-college-of-veterinary-medicine-news · verified · unique · Calling on Cooperative Extension to strengthen rural public health
+- v1_119c1bf0a0b57585 · src-veterinary-evidence · unresolved · unique · Diagnostic accuracy of cerebrospinal fluid pleocytosis in suspected meningoencephalomyelitis of unknown origin in canines
+- v1_3de48ee71dc6330f · src-nc-state-university · verified · unique · NC&#160;State Comfort Crew Offers ‘A Love Letter to Patients’
+- v1_1e0a9ca83091c3cf · src-veterinary-and-comparative-oncology · verified · unique · HSP90AA1 Expression and HSP90α Immunoreactivity in Canine Mammary Tumours
+- v1_7465888adb103657 · src-vet-practice-magazine · verified · unique · 75 rehoming organisations receive funding to help improve animal welfare
+- v1_50272157d49a06c7 · src-veterinary-and-comparative-oncology · verified · unique · Plasma Metabolomic Profiling of Canine Mammary Tumours: Diagnostic Biomarkers and Metabolic Signatures
+- v1_5f08b2fb4d4e23d5 · src-veterinary-and-comparative-oncology · verified · unique · Reirradiation in Canine and Feline Oncology: A Systematic Review of Clinical Outcomes, Toxicity and Cumulative Dose Reporting
+- v1_ececfb7d7617c630 · src-ivc-journal · verified · unique · Food Metabolomics and the Future of Nutritional Therapy in Veterinary Medicine
+- v1_3664f325178acec4 · src-ivc-journal · verified · unique · Physiotherapy for the Rehabilitation of Dogs with Acute Canine Idiopathic Polyradiculoneuritis (ACIP)
+- v1_53909f28e9c2c35b · src-veterinary-evidence · unresolved · unique · Can axillary temperature reliably predict rectal temperature in dogs?
+- v1_0e2a4e3d3496626b · src-virginia-tech-veterinary-college-news · verified · unique · VMCVM Staff Spotlight: Baylee Dillon
+- v1_dcfb36118915aeb5 · src-vet-practice-magazine · verified · unique · Pet ophthalmic health
+- v1_f9b66af489e0330a · src-nc-state-university · verified · unique · Nearly 130 Scientific Explorations Shine at CVM Research Forum
+- v1_0b0c4a913db063cb · src-veterinary-practice-news · verified · unique · FelineVMA reinforces commitment to Cat Friendly care with updated position statement
+- v1_cadf3a5eff50f6e0 · src-university-of-florida-veterinary-news · verified · unique · John Corsale named associate dean of clinical services
+- v1_5a70fa320a5f0635 · src-veterinary-dermatology · verified · unique · Development of a Scoring System to Evaluate Hair Coat Condition in Elderly Equines With Varying Degrees of Clinical Suspicion of Pituitary Pars Intermedia Dysfunction
+- v1_8aa80d0d1beaa140 · src-veterinary-ophthalmology · verified · unique · Detection and Characterization of Hemotropic Mycoplasma From the Aqueous and/or Vitreous Humor in Two Cats With Bilateral Chronic Uveitis Using Next Generation DNA Sequencing and Whole Genome Sequencing
+- v1_ea10728beb5ec8b0 · src-vet-candy · verified · unique · Veterinary Policy in the Spotlight: AVMA Delegates Prepare for Key Votes in January 2027
+- v1_546ebc5301575c2c · src-university-of-missouri-veterinary-news · verified · unique · Laura Nafe named VMX Small Animal Speaker of the Year
