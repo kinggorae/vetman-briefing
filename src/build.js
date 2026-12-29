@@ -2623,7 +2623,7 @@ ${a.sourceUrl ? `<a href="${esc(a.sourceUrl)}" target="_blank" rel="noopener nor
 <div class="nav">${
     prev ? `<a href="${esc(articlePath(prev))}"><div class="l">이전 기사</div><div class="t">${esc(prev.title)}</div></a>` : ""
   }${next ? `<a href="${esc(articlePath(next))}"><div class="l">다음 기사</div><div class="t">${esc(next.title)}</div></a>` : ""}</div>
-${event.length ? `<section class="related"><h2>같은 사건으로 추정되는 보도</h2><ul>${event.map(item=>`<li><a href="${esc(articlePath(item))}">${esc(item.title)}</a> · ${esc(item.source||"")} · ${esc(item.day)}</li>`).join("")}</ul></section>` : ""}
+${event.length ? `<section class="related"><h2>같은 사건으로 추정되는 보도 · 시간순</h2><ul>${[...event,a].sort((x,y)=>x.ts-y.ts).map(item=>`<li><small>${esc(item.day)} · ${esc(item.source||"")}</small><br>${item===a?"<strong>현재 기사 · "+esc(a.title)+"</strong>":(item.ts<a.ts?"이전":item.ts>a.ts?"후속":"같은 시각")+' · <a href="'+esc(articlePath(item))+'">'+esc(item.title)+'</a>'}</li>`).join("")}</ul></section>` : ""}
 ${related.length ? `<section class="related" aria-labelledby="related-title"><h2 id="related-title">같은 주제의 관련 기사</h2><ul>${related.map((item) => `<li><a href="${esc(articlePath(item))}"><strong>${esc(item.title)}</strong><span>${esc([item.kicker, item.dateLong || item.date].filter(Boolean).join(" · "))}</span></a></li>`).join("")}</ul></section>` : ""}
 <a class="home" href="/">${esc(data.dateLabel || data.date)} 브리핑 전체 보기 →</a>
 <footer class="site-f">
@@ -3776,7 +3776,7 @@ function build() {
       if (sourceKey) indexedSources.add(sourceKey);
       fs.writeFileSync(
         path.join(SITE_DIR, "article", `${articleSlug(a)}.html`),
-        renderArticlePage(a, data, all[i - 1] || null, all[i + 1] || null, relatedArticles(a, all), all.filter(x=>sameEvent(a,x)&&isIndexable(x)).slice(0,5))
+        renderArticlePage(a, data, all[i - 1] || null, all[i + 1] || null, relatedArticles(a, all), all.filter(x=>sameEvent(a,x)&&isIndexable(x)).sort((x,y)=>Math.abs(x.ts-a.ts)-Math.abs(y.ts-a.ts)).slice(0,8))
       );
       const flags = publishQualityIssues(qualityView(a), { duplicate: Boolean(a.duplicateSource) });
       flags.push(...imageRightsIssues(a));
