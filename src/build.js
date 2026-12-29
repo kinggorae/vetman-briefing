@@ -1633,7 +1633,7 @@ const APP_JS = String.raw`
   function articlePath(a){
     try{
       var url=new URL((a&&a.href)||location.pathname,location.href);
-      return url.pathname+url.search;
+      return url.pathname+url.search+url.hash;
     }catch(e){ return location.pathname; }
   }
   var BASE_PAGE_TITLE=document.title;
@@ -1650,7 +1650,7 @@ const APP_JS = String.raw`
   }
   function syncArticleHistory(a,mode){
     if(!a||!a.href) return;
-    var next=articlePath(a), current=location.pathname+location.search;
+    var next=articlePath(a), current=location.pathname+location.search+location.hash;
     var state={vmArticle:true,articleId:a.id};
     if(current===next){
       if(!history.state||!history.state.vmArticle) history.replaceState(state,'',next);

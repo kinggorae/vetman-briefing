@@ -76,10 +76,12 @@ test("homepage lead is complete and compact article opens before hydration", asy
   await page.goto("/", { waitUntil: "domcontentloaded" });
 
   const payload = await page.locator("#vm-issue").evaluate((node) => JSON.parse(node.textContent || "{}"));
-  expect(payload.articles[0].body?.length).toBeGreaterThan(0);
-  expect(payload.articles[1].body?.length).toBeGreaterThan(0);
-  expect(payload.articles[1].readReady).toBe(true);
   const todayItems = [...(payload.articles || []), ...(payload.briefs || []), ...(payload.stories || [])];
+  const cards=await page.locator("article[data-open]").evaluateAll(nodes=>nodes.slice(0,2).map(n=>n.dataset.open));
+  const [lead,second]=cards.map(id=>[...todayItems,...(payload.recent||[])].find(a=>a.id===id));
+  expect(lead.body?.length).toBeGreaterThan(0);
+  expect(second.body?.length).toBeGreaterThan(0);
+  expect(second.readReady).toBe(true);
   if (payload.count >= 30) {
     // 일간 발행 목표가 늘어나도 첫 HTML의 지면 전체가 보존되어야 한다.
     // 과거 30건 고정값은 실제 60건 발행분을 정상 payload인데도 실패시켰다.
@@ -111,7 +113,7 @@ test("homepage lead is complete and compact article opens before hydration", asy
   await expect(page.locator('.vm-detail[role="dialog"]')).toBeVisible({ timeout: 1_000 });
   await expect(page.getByText("기사 본문을 불러오는 중…")).toHaveCount(0);
   await expect(page.locator("#vm-detail-title")).toBeVisible();
-  await expect(page.locator(".vm-detail-body")).toContainText(payload.articles[1].body[0].slice(0, 30));
+  await expect(page.locator(".vm-detail-body")).toContainText(second.body[0].slice(0, 30));
   const readingProgress = page.locator(".vm-reading-progress");
   await expect(readingProgress).toHaveAttribute("role", "progressbar");
   await page.locator("#vm-db").evaluate((node) => { node.scrollTop = node.scrollHeight; node.dispatchEvent(new Event("scroll")); });
@@ -124,7 +126,13 @@ test("article detail has a shareable URL and browser history closes the panel", 
   const homeUrl = page.url();
   await page.locator("article[data-open]").nth(1).click();
   await expect(page.locator('.vm-detail[role="dialog"]')).toBeVisible();
-  await expect(page).toHaveURL(/\/article\//);
+  const id=await page.locator("article[data-open]").nth(1).getAttribute("data-open");
+  const href=await page.locator("#vm-issue").evaluate((el,key)=>{
+    const p=JSON.parse(el.textContent);
+    return [...p.articles,...p.briefs,...p.stories,...p.recent].find(x=>x.id===key).href;
+  },id);
+  expect(href.startsWith('/article/')||href.endsWith('#'+id)).toBeTruthy();
+  await expect(page).toHaveURL(new URL(href,homeUrl).href);
 
   await page.goBack();
   await expect(page).toHaveURL(homeUrl);
