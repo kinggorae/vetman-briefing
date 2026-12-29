@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T05:01:39.760Z",
+  "generatedAt": "2026-12-29T07:18:01.496Z",
   "status": "passed",
   "counts": {
-    "sitemapUrls": 900,
-    "checkedPages": 900,
+    "sitemapUrls": 940,
+    "checkedPages": 940,
     "critical": 0,
     "warnings": 0,
     "byKind": {
-      "article": 854,
+      "article": 894,
       "collection": 25,
       "topic": 18,
       "page": 3

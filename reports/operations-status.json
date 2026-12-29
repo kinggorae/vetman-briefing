@@ -1,12 +1,52 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T05:01:35.441Z",
+  "generatedAt": "2026-12-29T07:17:57.585Z",
   "publication": {
-    "totalArticles": 1782,
-    "index": 854,
+    "totalArticles": 1822,
+    "index": 894,
     "noindex": 928,
-    "indexRate": 0.4792,
+    "indexRate": 0.4907,
     "indexIds": [
+      "v1_954c2d689597131b",
+      "v1_83bf2a8a8cb2da0b",
+      "v1_83ca459a8d1cb481",
+      "v1_a38bd9b481a6b400",
+      "v1_7dabb67f9fbdf04c",
+      "v1_4866812f47767058",
+      "v1_8db668b94c734f21",
+      "v1_938dac1d25c4aac9",
+      "v1_02e05149ff07c601",
+      "v1_65ccc18f3f6e2024",
+      "v1_d106d117073e7580",
+      "v1_c6794a24e7a629a0",
+      "v1_8bd2e39d3a9cc708",
+      "v1_ecba60c18ac0d7b6",
+      "v1_6482ec413cfcba76",
+      "v1_7917319e248077bb",
+      "v1_f3cd1b36542e04a4",
+      "v1_8067981650ee73f3",
+      "v1_91ddabd60da86ef2",
+      "v1_1afeedbc980c9b64",
+      "v1_9fcc96e17b3eb38c",
+      "v1_d9748409e7edf67b",
+      "v1_49dd7c65e75754c3",
+      "v1_e7a562b95097d006",
+      "v1_0e70483054e10a42",
+      "v1_1ed808d4d013a866",
+      "v1_346f30b02e13c8d0",
+      "v1_7e12db993b71d9d5",
+      "v1_0f090afca9bb9719",
+      "v1_f194c581f3e54f11",
+      "v1_86fb427fcecea0c5",
+      "v1_7998858fa2f77c95",
+      "v1_21719446c16195d2",
+      "v1_aba5a68359b2780b",
+      "v1_d2b56570c007952e",
+      "v1_5aef6aa82e7af3d1",
+      "v1_467ec6848f6ae9ad",
+      "v1_199ea6e1ab3856fd",
+      "v1_d8f482b614cf0816",
+      "v1_197bbd207abeb9b9",
       "v1_2fb7b05c26849058",
       "v1_74543d888c511660",
       "v1_fe7747aa621326d0",
@@ -879,14 +919,14 @@
     "queue": 164,
     "byRisk": {
       "high": 141,
-      "low": 334,
-      "medium": 1307
+      "low": 335,
+      "medium": 1346
     },
     "byStatus": {
       "approved": 5,
       "correction-required": 1,
       "legacy-published": 457,
-      "published": 1319
+      "published": 1359
     },
     "reviewerRegistered": true
   },
@@ -910,12 +950,12 @@
     "total": 39,
     "byStatus": {
       "degraded": 7,
-      "failing": 5,
-      "healthy": 20,
-      "quiet": 6,
+      "failing": 7,
+      "healthy": 19,
+      "quiet": 5,
       "stale": 1
     },
-    "failing": 5
+    "failing": 7
   },
   "searchPerformance": {
     "rows": 0,
@@ -923,7 +963,7 @@
     "updatedAt": null
   },
   "gates": {
-    "automaticPublished": 657,
+    "automaticPublished": 697,
     "canIncreaseIndex": false,
     "requiresHumanAction": true
   }

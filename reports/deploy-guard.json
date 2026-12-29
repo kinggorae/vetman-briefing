@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T05:01:36.245Z",
+  "generatedAt": "2026-12-29T07:17:58.287Z",
   "critical": [],
   "warnings": [],
   "deployment": {
-    "sourceCommit": "c9801dc93741fe91660d42b99f56ebf2eeda490a",
-    "latestDate": "2026-12-28",
-    "publicArticleCount": 854,
-    "searchCount": 854,
-    "newsSitemapCount": 28
+    "sourceCommit": "8ff03bdf2826315b7aaa56ca98db74377834e900",
+    "latestDate": "2026-12-29",
+    "publicArticleCount": 894,
+    "searchCount": 894,
+    "newsSitemapCount": 68
   }
 }
